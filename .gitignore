@@ -1,0 +1,11 @@
+cache/
+shore_cache/
+private_results/
+__pycache__/
+.venv/
+node_modules/
+*-qa.png
+verify.mjs
+http.log
+
+/node_modules

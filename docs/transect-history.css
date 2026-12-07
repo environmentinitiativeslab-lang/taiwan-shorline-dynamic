@@ -1,0 +1,22 @@
+#transect-history{position:fixed;right:16px;top:58px;z-index:1101;width:min(365px,calc(100vw - 32px));max-height:65vh;overflow:auto;background:#fcfefe;color:#112c33;border:1px solid #cfe2e5;border-radius:14px;padding:13px 14px;box-shadow:0 5px 20px #00252a30;font:13px/1.36 system-ui,sans-serif}
+#transect-history header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+#transect-history h2{margin:2px 0 8px;font-size:18px;line-height:1.2;color:#054e5a}
+#transect-history label{display:block;margin:1px 0 3px;font-weight:700}
+#transect-history select{width:100%;border:1px solid #a3c4c8;background:white;color:#123e43;padding:5px 7px;border-radius:5px}
+#th-close{border:1px solid #a3c4c8;border-radius:6px;background:#eaf6f5;color:#065562;font-size:18px;line-height:1.1;padding:1px 8px;cursor:pointer}
+#th-meta{margin:7px 0;color:#435b61}
+.th-kicker{color:#3a686d;letter-spacing:.10em;font-size:10px;font-weight:750}
+.th-foot{display:flex;gap:8px 14px;flex-wrap:wrap;font-size:11px;color:#385158}
+.th-note{font-size:11px;color:#43575d;margin:7px 0 0}
+#th-chart svg{display:block;width:100%;height:auto;background:#f5fbfa;border:1px solid #e2eceb;border-radius:8px}
+.th-axis{font-family:system-ui,sans-serif;font-size:9px;fill:#34565b}
+.th-grid{stroke:#d7e5e3;stroke-width:1}.th-zero{stroke:#6a8789;stroke-width:1.2}
+.th-current-year{stroke:#b34625;stroke-opacity:.45;stroke-dasharray:3 3}
+.th-no-observation{stroke:#899b9d;stroke-width:1.4}.th-series{stroke:#0b716c;stroke-width:2;stroke-linecap:round}
+.th-dot{fill:#0b716c;stroke:#f9fffc;stroke-width:.8}.th-highlight-dot{fill:#b34625;stroke:#fcffff;stroke-width:.8}
+#th-table{margin-top:8px}#th-table summary{cursor:pointer}
+#th-rows{max-height:170px;overflow:auto}#th-rows table{width:100%;border-collapse:collapse;font-size:11px}#th-rows th,#th-rows td{text-align:left;padding:3px 5px;border-bottom:1px solid #e1ebeb}
+@media(max-width:670px){
+  #transect-history{right:10px;top:55px;width:min(295px,calc(100vw - 54px));max-height:40vh;padding:9px 11px}
+  #transect-history h2{font-size:15px}
+}

@@ -1,0 +1,1112 @@
+comparison,early_year,late_year,transect,reason,raw_offset_m
+vs_baseline,2015,2016,5,Large apparent offset: requires manual review,3130.0
+vs_baseline,2015,2016,25,Inlet or inland excursion screen,-230.0
+vs_baseline,2015,2016,35,Large apparent offset: requires manual review,-2700.0
+vs_baseline,2015,2016,55,Inlet or inland excursion screen,-260.0
+vs_baseline,2015,2016,75,Large apparent offset: requires manual review,-2730.0
+vs_baseline,2015,2016,85,Inlet or inland excursion screen,350.0
+vs_baseline,2015,2016,95,Large apparent offset: requires manual review,3210.0
+vs_baseline,2015,2016,105,Inlet or inland excursion screen,-110.0
+vs_baseline,2015,2016,155,Large apparent offset: requires manual review,-2630.0
+vs_baseline,2015,2016,165,Large apparent offset: requires manual review,2320.0
+vs_baseline,2015,2016,175,Large apparent offset: requires manual review,260.0
+vs_baseline,2015,2016,185,Large apparent offset: requires manual review,220.0
+vs_baseline,2015,2016,205,Inlet or inland excursion screen,1220.0
+vs_baseline,2015,2016,215,Large apparent offset: requires manual review,-2600.0
+vs_baseline,2015,2016,225,Inlet or inland excursion screen,-1010.0
+vs_baseline,2015,2016,235,Inlet or inland excursion screen,640.0
+vs_baseline,2015,2016,245,Inlet or inland excursion screen,90.0
+vs_baseline,2015,2016,255,Inlet or inland excursion screen,1410.0
+vs_baseline,2015,2016,265,Inlet or inland excursion screen,830.0
+vs_baseline,2015,2016,285,Large apparent offset: requires manual review,2800.0
+vs_baseline,2015,2016,295,Large apparent offset: requires manual review,230.0
+vs_baseline,2015,2016,305,Inlet or inland excursion screen,2350.0
+vs_baseline,2015,2016,315,Inlet or inland excursion screen,210.0
+vs_baseline,2015,2016,325,Inlet or inland excursion screen,220.0
+vs_baseline,2015,2016,335,Large apparent offset: requires manual review,310.0
+vs_baseline,2015,2016,345,Inlet or inland excursion screen,290.0
+vs_baseline,2015,2016,355,Large apparent offset: requires manual review,290.0
+vs_baseline,2015,2016,365,Inlet or inland excursion screen,-60.0
+vs_baseline,2015,2016,375,Inlet or inland excursion screen,290.0
+vs_baseline,2015,2016,395,Large apparent offset: requires manual review,230.0
+vs_baseline,2015,2016,425,Large apparent offset: requires manual review,220.0
+vs_baseline,2015,2016,435,Inlet or inland excursion screen,310.0
+vs_baseline,2015,2016,445,Large apparent offset: requires manual review,330.0
+vs_baseline,2015,2016,455,Inlet or inland excursion screen,170.0
+vs_baseline,2015,2016,465,Large apparent offset: requires manual review,-1980.0
+vs_baseline,2015,2016,495,Inlet or inland excursion screen,580.0
+vs_baseline,2015,2016,505,Inlet or inland excursion screen,-130.0
+vs_baseline,2015,2016,515,Inlet or inland excursion screen,-1640.0
+vs_baseline,2015,2016,525,Inlet or inland excursion screen,150.0
+vs_baseline,2015,2016,535,Inlet or inland excursion screen,470.0
+vs_baseline,2015,2016,545,Large apparent offset: requires manual review,350.0
+vs_baseline,2015,2016,555,Inlet or inland excursion screen,-130.0
+vs_baseline,2015,2016,565,Large apparent offset: requires manual review,280.0
+vs_baseline,2015,2016,575,Inlet or inland excursion screen,980.0
+vs_baseline,2015,2016,585,Inlet or inland excursion screen,540.0
+vs_baseline,2015,2016,595,Inlet or inland excursion screen,1110.0
+vs_baseline,2015,2016,605,Inlet or inland excursion screen,1150.0
+vs_baseline,2015,2016,615,Inlet or inland excursion screen,1240.0
+vs_baseline,2015,2016,625,Large apparent offset: requires manual review,220.0
+vs_baseline,2015,2016,635,Inlet or inland excursion screen,230.0
+vs_baseline,2015,2016,645,Large apparent offset: requires manual review,570.0
+vs_baseline,2015,2016,665,Inlet or inland excursion screen,810.0
+vs_baseline,2015,2016,675,Inlet or inland excursion screen,790.0
+vs_baseline,2015,2016,685,Large apparent offset: requires manual review,340.0
+vs_baseline,2015,2016,695,Large apparent offset: requires manual review,320.0
+vs_baseline,2015,2016,705,Large apparent offset: requires manual review,290.0
+vs_baseline,2015,2016,735,Inlet or inland excursion screen,-310.0
+vs_baseline,2015,2016,765,Large apparent offset: requires manual review,450.0
+adjacent_observations,2015,2016,5,Large apparent offset: requires manual review,3130.0
+adjacent_observations,2015,2016,25,Inlet or inland excursion screen,-230.0
+adjacent_observations,2015,2016,35,Large apparent offset: requires manual review,-2700.0
+adjacent_observations,2015,2016,55,Inlet or inland excursion screen,-260.0
+adjacent_observations,2015,2016,75,Large apparent offset: requires manual review,-2730.0
+adjacent_observations,2015,2016,85,Inlet or inland excursion screen,350.0
+adjacent_observations,2015,2016,95,Large apparent offset: requires manual review,3210.0
+adjacent_observations,2015,2016,105,Inlet or inland excursion screen,-110.0
+adjacent_observations,2015,2016,155,Large apparent offset: requires manual review,-2630.0
+adjacent_observations,2015,2016,165,Large apparent offset: requires manual review,2320.0
+adjacent_observations,2015,2016,175,Large apparent offset: requires manual review,260.0
+adjacent_observations,2015,2016,185,Large apparent offset: requires manual review,220.0
+adjacent_observations,2015,2016,205,Inlet or inland excursion screen,1220.0
+adjacent_observations,2015,2016,215,Large apparent offset: requires manual review,-2600.0
+adjacent_observations,2015,2016,225,Inlet or inland excursion screen,-1010.0
+adjacent_observations,2015,2016,235,Inlet or inland excursion screen,640.0
+adjacent_observations,2015,2016,245,Inlet or inland excursion screen,90.0
+adjacent_observations,2015,2016,255,Inlet or inland excursion screen,1410.0
+adjacent_observations,2015,2016,265,Inlet or inland excursion screen,830.0
+adjacent_observations,2015,2016,285,Large apparent offset: requires manual review,2800.0
+adjacent_observations,2015,2016,295,Large apparent offset: requires manual review,230.0
+adjacent_observations,2015,2016,305,Inlet or inland excursion screen,2350.0
+adjacent_observations,2015,2016,315,Inlet or inland excursion screen,210.0
+adjacent_observations,2015,2016,325,Inlet or inland excursion screen,220.0
+adjacent_observations,2015,2016,335,Large apparent offset: requires manual review,310.0
+adjacent_observations,2015,2016,345,Inlet or inland excursion screen,290.0
+adjacent_observations,2015,2016,355,Large apparent offset: requires manual review,290.0
+adjacent_observations,2015,2016,365,Inlet or inland excursion screen,-60.0
+adjacent_observations,2015,2016,375,Inlet or inland excursion screen,290.0
+adjacent_observations,2015,2016,395,Large apparent offset: requires manual review,230.0
+adjacent_observations,2015,2016,425,Large apparent offset: requires manual review,220.0
+adjacent_observations,2015,2016,435,Inlet or inland excursion screen,310.0
+adjacent_observations,2015,2016,445,Large apparent offset: requires manual review,330.0
+adjacent_observations,2015,2016,455,Inlet or inland excursion screen,170.0
+adjacent_observations,2015,2016,465,Large apparent offset: requires manual review,-1980.0
+adjacent_observations,2015,2016,495,Inlet or inland excursion screen,580.0
+adjacent_observations,2015,2016,505,Inlet or inland excursion screen,-130.0
+adjacent_observations,2015,2016,515,Inlet or inland excursion screen,-1640.0
+adjacent_observations,2015,2016,525,Inlet or inland excursion screen,150.0
+adjacent_observations,2015,2016,535,Inlet or inland excursion screen,470.0
+adjacent_observations,2015,2016,545,Large apparent offset: requires manual review,350.0
+adjacent_observations,2015,2016,555,Inlet or inland excursion screen,-130.0
+adjacent_observations,2015,2016,565,Large apparent offset: requires manual review,280.0
+adjacent_observations,2015,2016,575,Inlet or inland excursion screen,980.0
+adjacent_observations,2015,2016,585,Inlet or inland excursion screen,540.0
+adjacent_observations,2015,2016,595,Inlet or inland excursion screen,1110.0
+adjacent_observations,2015,2016,605,Inlet or inland excursion screen,1150.0
+adjacent_observations,2015,2016,615,Inlet or inland excursion screen,1240.0
+adjacent_observations,2015,2016,625,Large apparent offset: requires manual review,220.0
+adjacent_observations,2015,2016,635,Inlet or inland excursion screen,230.0
+adjacent_observations,2015,2016,645,Large apparent offset: requires manual review,570.0
+adjacent_observations,2015,2016,665,Inlet or inland excursion screen,810.0
+adjacent_observations,2015,2016,675,Inlet or inland excursion screen,790.0
+adjacent_observations,2015,2016,685,Large apparent offset: requires manual review,340.0
+adjacent_observations,2015,2016,695,Large apparent offset: requires manual review,320.0
+adjacent_observations,2015,2016,705,Large apparent offset: requires manual review,290.0
+adjacent_observations,2015,2016,735,Inlet or inland excursion screen,-310.0
+adjacent_observations,2015,2016,765,Large apparent offset: requires manual review,450.0
+vs_baseline,2015,2017,35,Large apparent offset: requires manual review,-2690.0
+vs_baseline,2015,2017,55,Inlet or inland excursion screen,-1980.0
+vs_baseline,2015,2017,75,Large apparent offset: requires manual review,-2820.0
+vs_baseline,2015,2017,85,Inlet or inland excursion screen,200.0
+vs_baseline,2015,2017,135,Inlet or inland excursion screen,-2070.0
+vs_baseline,2015,2017,155,Large apparent offset: requires manual review,-2810.0
+vs_baseline,2015,2017,205,Inlet or inland excursion screen,1030.0
+vs_baseline,2015,2017,215,Large apparent offset: requires manual review,-2840.0
+vs_baseline,2015,2017,225,Inlet or inland excursion screen,-1030.0
+vs_baseline,2015,2017,235,Inlet or inland excursion screen,-1410.0
+vs_baseline,2015,2017,245,Inlet or inland excursion screen,-370.0
+vs_baseline,2015,2017,255,Inlet or inland excursion screen,770.0
+vs_baseline,2015,2017,265,Inlet or inland excursion screen,180.0
+vs_baseline,2015,2017,275,Inlet or inland excursion screen,-580.0
+vs_baseline,2015,2017,305,Inlet or inland excursion screen,-1070.0
+vs_baseline,2015,2017,325,Inlet or inland excursion screen,-2420.0
+vs_baseline,2015,2017,335,Inlet or inland excursion screen,-2490.0
+vs_baseline,2015,2017,345,Inlet or inland excursion screen,-260.0
+vs_baseline,2015,2017,355,Inlet or inland excursion screen,-290.0
+vs_baseline,2015,2017,375,Inlet or inland excursion screen,0.0
+vs_baseline,2015,2017,435,Inlet or inland excursion screen,40.0
+vs_baseline,2015,2017,465,Inlet or inland excursion screen,-2430.0
+vs_baseline,2015,2017,495,Inlet or inland excursion screen,100.0
+vs_baseline,2015,2017,505,Large apparent offset: requires manual review,-230.0
+vs_baseline,2015,2017,515,Large apparent offset: requires manual review,-2070.0
+vs_baseline,2015,2017,525,Large apparent offset: requires manual review,-290.0
+vs_baseline,2015,2017,535,Inlet or inland excursion screen,-590.0
+vs_baseline,2015,2017,545,Large apparent offset: requires manual review,-250.0
+vs_baseline,2015,2017,555,Large apparent offset: requires manual review,-270.0
+vs_baseline,2015,2017,565,Inlet or inland excursion screen,-620.0
+vs_baseline,2015,2017,575,Inlet or inland excursion screen,440.0
+vs_baseline,2015,2017,585,Inlet or inland excursion screen,230.0
+vs_baseline,2015,2017,595,Inlet or inland excursion screen,280.0
+vs_baseline,2015,2017,605,Inlet or inland excursion screen,60.0
+vs_baseline,2015,2017,615,Inlet or inland excursion screen,730.0
+vs_baseline,2015,2017,625,Large apparent offset: requires manual review,-380.0
+vs_baseline,2015,2017,635,Inlet or inland excursion screen,-540.0
+vs_baseline,2015,2017,665,Inlet or inland excursion screen,20.0
+vs_baseline,2015,2017,675,Inlet or inland excursion screen,-180.0
+vs_baseline,2015,2017,685,Inlet or inland excursion screen,-410.0
+vs_baseline,2015,2017,695,Inlet or inland excursion screen,-390.0
+adjacent_observations,2016,2017,5,Large apparent offset: requires manual review,-3060.0
+adjacent_observations,2016,2017,25,Inlet or inland excursion screen,250.0
+adjacent_observations,2016,2017,55,Inlet or inland excursion screen,-1720.0
+adjacent_observations,2016,2017,95,Large apparent offset: requires manual review,-3220.0
+adjacent_observations,2016,2017,105,Inlet or inland excursion screen,80.0
+adjacent_observations,2016,2017,115,Large apparent offset: requires manual review,-260.0
+adjacent_observations,2016,2017,135,Inlet or inland excursion screen,-2190.0
+adjacent_observations,2016,2017,165,Large apparent offset: requires manual review,-2340.0
+adjacent_observations,2016,2017,215,Large apparent offset: requires manual review,-240.0
+adjacent_observations,2016,2017,225,Inlet or inland excursion screen,-20.0
+adjacent_observations,2016,2017,235,Inlet or inland excursion screen,-2050.0
+adjacent_observations,2016,2017,245,Inlet or inland excursion screen,-460.0
+adjacent_observations,2016,2017,255,Inlet or inland excursion screen,-640.0
+adjacent_observations,2016,2017,265,Inlet or inland excursion screen,-650.0
+adjacent_observations,2016,2017,275,Inlet or inland excursion screen,-670.0
+adjacent_observations,2016,2017,285,Large apparent offset: requires manual review,-2860.0
+adjacent_observations,2016,2017,295,Large apparent offset: requires manual review,-290.0
+adjacent_observations,2016,2017,305,Inlet or inland excursion screen,-3420.0
+adjacent_observations,2016,2017,315,Inlet or inland excursion screen,-370.0
+adjacent_observations,2016,2017,325,Inlet or inland excursion screen,-2640.0
+adjacent_observations,2016,2017,335,Inlet or inland excursion screen,-2800.0
+adjacent_observations,2016,2017,345,Inlet or inland excursion screen,-550.0
+adjacent_observations,2016,2017,355,Inlet or inland excursion screen,-580.0
+adjacent_observations,2016,2017,365,Inlet or inland excursion screen,20.0
+adjacent_observations,2016,2017,375,Large apparent offset: requires manual review,-290.0
+adjacent_observations,2016,2017,385,Large apparent offset: requires manual review,-210.0
+adjacent_observations,2016,2017,395,Large apparent offset: requires manual review,-290.0
+adjacent_observations,2016,2017,405,Large apparent offset: requires manual review,-220.0
+adjacent_observations,2016,2017,415,Large apparent offset: requires manual review,-210.0
+adjacent_observations,2016,2017,425,Large apparent offset: requires manual review,-310.0
+adjacent_observations,2016,2017,435,Large apparent offset: requires manual review,-270.0
+adjacent_observations,2016,2017,445,Large apparent offset: requires manual review,-380.0
+adjacent_observations,2016,2017,455,Inlet or inland excursion screen,-220.0
+adjacent_observations,2016,2017,465,Inlet or inland excursion screen,-450.0
+adjacent_observations,2016,2017,475,Large apparent offset: requires manual review,-300.0
+adjacent_observations,2016,2017,485,Large apparent offset: requires manual review,-260.0
+adjacent_observations,2016,2017,495,Large apparent offset: requires manual review,-480.0
+adjacent_observations,2016,2017,505,Inlet or inland excursion screen,-100.0
+adjacent_observations,2016,2017,515,Inlet or inland excursion screen,-430.0
+adjacent_observations,2016,2017,525,Inlet or inland excursion screen,-440.0
+adjacent_observations,2016,2017,535,Inlet or inland excursion screen,-1060.0
+adjacent_observations,2016,2017,545,Large apparent offset: requires manual review,-600.0
+adjacent_observations,2016,2017,555,Inlet or inland excursion screen,-140.0
+adjacent_observations,2016,2017,565,Inlet or inland excursion screen,-900.0
+adjacent_observations,2016,2017,575,Large apparent offset: requires manual review,-540.0
+adjacent_observations,2016,2017,585,Inlet or inland excursion screen,-310.0
+adjacent_observations,2016,2017,595,Inlet or inland excursion screen,-830.0
+adjacent_observations,2016,2017,605,Inlet or inland excursion screen,-1090.0
+adjacent_observations,2016,2017,615,Large apparent offset: requires manual review,-510.0
+adjacent_observations,2016,2017,625,Large apparent offset: requires manual review,-600.0
+adjacent_observations,2016,2017,635,Inlet or inland excursion screen,-770.0
+adjacent_observations,2016,2017,645,Large apparent offset: requires manual review,-570.0
+adjacent_observations,2016,2017,665,Inlet or inland excursion screen,-790.0
+adjacent_observations,2016,2017,675,Inlet or inland excursion screen,-970.0
+adjacent_observations,2016,2017,685,Inlet or inland excursion screen,-750.0
+adjacent_observations,2016,2017,695,Inlet or inland excursion screen,-710.0
+adjacent_observations,2016,2017,705,Large apparent offset: requires manual review,-280.0
+adjacent_observations,2016,2017,715,Large apparent offset: requires manual review,-270.0
+adjacent_observations,2016,2017,735,Inlet or inland excursion screen,300.0
+adjacent_observations,2016,2017,765,Large apparent offset: requires manual review,-440.0
+adjacent_observations,2016,2017,775,Large apparent offset: requires manual review,-250.0
+vs_baseline,2015,2018,35,Large apparent offset: requires manual review,-2680.0
+vs_baseline,2015,2018,45,Inlet or inland excursion screen,-920.0
+vs_baseline,2015,2018,55,Inlet or inland excursion screen,-420.0
+vs_baseline,2015,2018,75,Large apparent offset: requires manual review,-2810.0
+vs_baseline,2015,2018,85,Inlet or inland excursion screen,310.0
+vs_baseline,2015,2018,115,Inlet or inland excursion screen,-100.0
+vs_baseline,2015,2018,125,Inlet or inland excursion screen,-750.0
+vs_baseline,2015,2018,155,Large apparent offset: requires manual review,-2700.0
+vs_baseline,2015,2018,195,Inlet or inland excursion screen,-250.0
+vs_baseline,2015,2018,205,Inlet or inland excursion screen,1120.0
+vs_baseline,2015,2018,215,Inlet or inland excursion screen,-3250.0
+vs_baseline,2015,2018,235,Inlet or inland excursion screen,3970.0
+vs_baseline,2015,2018,255,Inlet or inland excursion screen,950.0
+vs_baseline,2015,2018,265,Inlet or inland excursion screen,800.0
+vs_baseline,2015,2018,305,Inlet or inland excursion screen,600.0
+vs_baseline,2015,2018,315,Inlet or inland excursion screen,-340.0
+vs_baseline,2015,2018,345,Inlet or inland excursion screen,110.0
+vs_baseline,2015,2018,375,Inlet or inland excursion screen,60.0
+vs_baseline,2015,2018,385,Inlet or inland excursion screen,-3070.0
+vs_baseline,2015,2018,435,Inlet or inland excursion screen,50.0
+vs_baseline,2015,2018,465,Inlet or inland excursion screen,-2430.0
+vs_baseline,2015,2018,475,Large apparent offset: requires manual review,1990.0
+vs_baseline,2015,2018,495,Inlet or inland excursion screen,320.0
+vs_baseline,2015,2018,515,Large apparent offset: requires manual review,-1810.0
+vs_baseline,2015,2018,535,Inlet or inland excursion screen,-240.0
+vs_baseline,2015,2018,555,Inlet or inland excursion screen,-50.0
+vs_baseline,2015,2018,565,Inlet or inland excursion screen,-180.0
+vs_baseline,2015,2018,575,Inlet or inland excursion screen,580.0
+vs_baseline,2015,2018,585,Inlet or inland excursion screen,750.0
+vs_baseline,2015,2018,595,Inlet or inland excursion screen,630.0
+vs_baseline,2015,2018,605,Inlet or inland excursion screen,960.0
+vs_baseline,2015,2018,615,Inlet or inland excursion screen,390.0
+vs_baseline,2015,2018,625,Large apparent offset: requires manual review,-210.0
+vs_baseline,2015,2018,665,Inlet or inland excursion screen,20.0
+vs_baseline,2015,2018,675,Inlet or inland excursion screen,370.0
+vs_baseline,2015,2018,685,Inlet or inland excursion screen,-400.0
+vs_baseline,2015,2018,775,Inlet or inland excursion screen,-150.0
+adjacent_observations,2017,2018,45,Inlet or inland excursion screen,-900.0
+adjacent_observations,2017,2018,55,Inlet or inland excursion screen,1560.0
+adjacent_observations,2017,2018,115,Inlet or inland excursion screen,0.0
+adjacent_observations,2017,2018,125,Inlet or inland excursion screen,-710.0
+adjacent_observations,2017,2018,135,Inlet or inland excursion screen,2140.0
+adjacent_observations,2017,2018,195,Inlet or inland excursion screen,-240.0
+adjacent_observations,2017,2018,215,Inlet or inland excursion screen,-410.0
+adjacent_observations,2017,2018,225,Inlet or inland excursion screen,1140.0
+adjacent_observations,2017,2018,235,Inlet or inland excursion screen,5380.0
+adjacent_observations,2017,2018,245,Inlet or inland excursion screen,480.0
+adjacent_observations,2017,2018,255,Inlet or inland excursion screen,180.0
+adjacent_observations,2017,2018,265,Inlet or inland excursion screen,620.0
+adjacent_observations,2017,2018,275,Inlet or inland excursion screen,480.0
+adjacent_observations,2017,2018,305,Inlet or inland excursion screen,1670.0
+adjacent_observations,2017,2018,315,Inlet or inland excursion screen,-180.0
+adjacent_observations,2017,2018,325,Inlet or inland excursion screen,2470.0
+adjacent_observations,2017,2018,335,Inlet or inland excursion screen,2570.0
+adjacent_observations,2017,2018,345,Inlet or inland excursion screen,370.0
+adjacent_observations,2017,2018,355,Inlet or inland excursion screen,350.0
+adjacent_observations,2017,2018,385,Inlet or inland excursion screen,-2980.0
+adjacent_observations,2017,2018,435,Inlet or inland excursion screen,10.0
+adjacent_observations,2017,2018,465,Inlet or inland excursion screen,0.0
+adjacent_observations,2017,2018,475,Large apparent offset: requires manual review,2130.0
+adjacent_observations,2017,2018,495,Large apparent offset: requires manual review,220.0
+adjacent_observations,2017,2018,515,Large apparent offset: requires manual review,260.0
+adjacent_observations,2017,2018,525,Large apparent offset: requires manual review,340.0
+adjacent_observations,2017,2018,535,Inlet or inland excursion screen,350.0
+adjacent_observations,2017,2018,545,Large apparent offset: requires manual review,370.0
+adjacent_observations,2017,2018,555,Inlet or inland excursion screen,220.0
+adjacent_observations,2017,2018,565,Inlet or inland excursion screen,440.0
+adjacent_observations,2017,2018,585,Inlet or inland excursion screen,520.0
+adjacent_observations,2017,2018,595,Inlet or inland excursion screen,350.0
+adjacent_observations,2017,2018,605,Inlet or inland excursion screen,900.0
+adjacent_observations,2017,2018,615,Inlet or inland excursion screen,-340.0
+adjacent_observations,2017,2018,635,Inlet or inland excursion screen,540.0
+adjacent_observations,2017,2018,665,Inlet or inland excursion screen,0.0
+adjacent_observations,2017,2018,675,Inlet or inland excursion screen,550.0
+adjacent_observations,2017,2018,685,Inlet or inland excursion screen,10.0
+adjacent_observations,2017,2018,695,Inlet or inland excursion screen,410.0
+adjacent_observations,2017,2018,775,Inlet or inland excursion screen,0.0
+vs_baseline,2015,2019,5,No stable paired crossing,
+vs_baseline,2015,2019,35,Inlet or inland excursion screen,-3040.0
+vs_baseline,2015,2019,75,Large apparent offset: requires manual review,-2710.0
+vs_baseline,2015,2019,85,Inlet or inland excursion screen,230.0
+vs_baseline,2015,2019,155,Inlet or inland excursion screen,-3180.0
+vs_baseline,2015,2019,205,Inlet or inland excursion screen,1150.0
+vs_baseline,2015,2019,215,Inlet or inland excursion screen,-3130.0
+vs_baseline,2015,2019,225,Inlet or inland excursion screen,-40.0
+vs_baseline,2015,2019,235,Inlet or inland excursion screen,-450.0
+vs_baseline,2015,2019,255,Inlet or inland excursion screen,1390.0
+vs_baseline,2015,2019,265,Inlet or inland excursion screen,850.0
+vs_baseline,2015,2019,295,Large apparent offset: requires manual review,240.0
+vs_baseline,2015,2019,305,Inlet or inland excursion screen,490.0
+vs_baseline,2015,2019,315,Inlet or inland excursion screen,-150.0
+vs_baseline,2015,2019,335,Inlet or inland excursion screen,-190.0
+vs_baseline,2015,2019,345,Inlet or inland excursion screen,110.0
+vs_baseline,2015,2019,355,Inlet or inland excursion screen,-160.0
+vs_baseline,2015,2019,365,Inlet or inland excursion screen,-30.0
+vs_baseline,2015,2019,375,Inlet or inland excursion screen,100.0
+vs_baseline,2015,2019,435,Inlet or inland excursion screen,90.0
+vs_baseline,2015,2019,465,Large apparent offset: requires manual review,-2280.0
+vs_baseline,2015,2019,475,Inlet or inland excursion screen,-150.0
+vs_baseline,2015,2019,495,Inlet or inland excursion screen,330.0
+vs_baseline,2015,2019,515,Large apparent offset: requires manual review,-1740.0
+vs_baseline,2015,2019,535,Inlet or inland excursion screen,180.0
+vs_baseline,2015,2019,545,Inlet or inland excursion screen,-270.0
+vs_baseline,2015,2019,555,Inlet or inland excursion screen,70.0
+vs_baseline,2015,2019,575,Inlet or inland excursion screen,400.0
+vs_baseline,2015,2019,585,Inlet or inland excursion screen,820.0
+vs_baseline,2015,2019,595,Inlet or inland excursion screen,930.0
+vs_baseline,2015,2019,605,Inlet or inland excursion screen,1120.0
+vs_baseline,2015,2019,615,Inlet or inland excursion screen,1220.0
+vs_baseline,2015,2019,635,Large apparent offset: requires manual review,300.0
+vs_baseline,2015,2019,665,Inlet or inland excursion screen,10.0
+vs_baseline,2015,2019,675,Inlet or inland excursion screen,170.0
+vs_baseline,2015,2019,685,Large apparent offset: requires manual review,330.0
+vs_baseline,2015,2019,705,Large apparent offset: requires manual review,210.0
+adjacent_observations,2018,2019,5,No stable paired crossing,
+adjacent_observations,2018,2019,35,Inlet or inland excursion screen,-360.0
+adjacent_observations,2018,2019,45,Inlet or inland excursion screen,1030.0
+adjacent_observations,2018,2019,55,Inlet or inland excursion screen,420.0
+adjacent_observations,2018,2019,115,Inlet or inland excursion screen,120.0
+adjacent_observations,2018,2019,125,Inlet or inland excursion screen,900.0
+adjacent_observations,2018,2019,155,Inlet or inland excursion screen,-480.0
+adjacent_observations,2018,2019,195,Inlet or inland excursion screen,340.0
+adjacent_observations,2018,2019,215,Inlet or inland excursion screen,120.0
+adjacent_observations,2018,2019,225,Inlet or inland excursion screen,-150.0
+adjacent_observations,2018,2019,235,Inlet or inland excursion screen,-4420.0
+adjacent_observations,2018,2019,255,Inlet or inland excursion screen,440.0
+adjacent_observations,2018,2019,315,Inlet or inland excursion screen,190.0
+adjacent_observations,2018,2019,335,Inlet or inland excursion screen,-270.0
+adjacent_observations,2018,2019,355,Inlet or inland excursion screen,-220.0
+adjacent_observations,2018,2019,365,Inlet or inland excursion screen,0.0
+adjacent_observations,2018,2019,385,Inlet or inland excursion screen,3070.0
+adjacent_observations,2018,2019,435,Inlet or inland excursion screen,40.0
+adjacent_observations,2018,2019,465,Inlet or inland excursion screen,150.0
+adjacent_observations,2018,2019,475,Inlet or inland excursion screen,-2140.0
+adjacent_observations,2018,2019,495,Inlet or inland excursion screen,10.0
+adjacent_observations,2018,2019,535,Inlet or inland excursion screen,420.0
+adjacent_observations,2018,2019,545,Inlet or inland excursion screen,-390.0
+adjacent_observations,2018,2019,555,Inlet or inland excursion screen,120.0
+adjacent_observations,2018,2019,565,Inlet or inland excursion screen,280.0
+adjacent_observations,2018,2019,575,Inlet or inland excursion screen,-180.0
+adjacent_observations,2018,2019,595,Inlet or inland excursion screen,300.0
+adjacent_observations,2018,2019,605,Inlet or inland excursion screen,160.0
+adjacent_observations,2018,2019,615,Inlet or inland excursion screen,830.0
+adjacent_observations,2018,2019,625,Large apparent offset: requires manual review,410.0
+adjacent_observations,2018,2019,635,Large apparent offset: requires manual review,300.0
+adjacent_observations,2018,2019,665,Inlet or inland excursion screen,-10.0
+adjacent_observations,2018,2019,675,Inlet or inland excursion screen,-200.0
+adjacent_observations,2018,2019,685,Inlet or inland excursion screen,730.0
+adjacent_observations,2018,2019,775,Inlet or inland excursion screen,160.0
+vs_baseline,2015,2020,35,Large apparent offset: requires manual review,-2700.0
+vs_baseline,2015,2020,75,Large apparent offset: requires manual review,-2820.0
+vs_baseline,2015,2020,85,Inlet or inland excursion screen,280.0
+vs_baseline,2015,2020,155,Large apparent offset: requires manual review,-2800.0
+vs_baseline,2015,2020,205,Inlet or inland excursion screen,1010.0
+vs_baseline,2015,2020,215,Large apparent offset: requires manual review,-2860.0
+vs_baseline,2015,2020,235,Inlet or inland excursion screen,470.0
+vs_baseline,2015,2020,255,Inlet or inland excursion screen,1250.0
+vs_baseline,2015,2020,265,Inlet or inland excursion screen,680.0
+vs_baseline,2015,2020,305,Inlet or inland excursion screen,580.0
+vs_baseline,2015,2020,345,Inlet or inland excursion screen,50.0
+vs_baseline,2015,2020,375,Inlet or inland excursion screen,40.0
+vs_baseline,2015,2020,435,Inlet or inland excursion screen,140.0
+vs_baseline,2015,2020,465,Large apparent offset: requires manual review,-2250.0
+vs_baseline,2015,2020,495,Inlet or inland excursion screen,200.0
+vs_baseline,2015,2020,515,Large apparent offset: requires manual review,-1910.0
+vs_baseline,2015,2020,535,Inlet or inland excursion screen,30.0
+vs_baseline,2015,2020,545,Large apparent offset: requires manual review,-260.0
+vs_baseline,2015,2020,555,Large apparent offset: requires manual review,-260.0
+vs_baseline,2015,2020,565,Inlet or inland excursion screen,-590.0
+vs_baseline,2015,2020,575,Inlet or inland excursion screen,30.0
+vs_baseline,2015,2020,585,Inlet or inland excursion screen,-380.0
+vs_baseline,2015,2020,595,Inlet or inland excursion screen,780.0
+vs_baseline,2015,2020,605,Inlet or inland excursion screen,780.0
+vs_baseline,2015,2020,615,Inlet or inland excursion screen,740.0
+vs_baseline,2015,2020,625,Large apparent offset: requires manual review,-360.0
+vs_baseline,2015,2020,635,Large apparent offset: requires manual review,-250.0
+vs_baseline,2015,2020,645,Large apparent offset: requires manual review,-560.0
+vs_baseline,2015,2020,655,Inlet or inland excursion screen,-1360.0
+vs_baseline,2015,2020,665,Inlet or inland excursion screen,-540.0
+vs_baseline,2015,2020,675,Inlet or inland excursion screen,310.0
+adjacent_observations,2019,2020,5,No stable paired crossing,
+adjacent_observations,2019,2020,35,Inlet or inland excursion screen,340.0
+adjacent_observations,2019,2020,155,Inlet or inland excursion screen,380.0
+adjacent_observations,2019,2020,215,Inlet or inland excursion screen,270.0
+adjacent_observations,2019,2020,225,Inlet or inland excursion screen,70.0
+adjacent_observations,2019,2020,235,Inlet or inland excursion screen,920.0
+adjacent_observations,2019,2020,295,Large apparent offset: requires manual review,-220.0
+adjacent_observations,2019,2020,315,Inlet or inland excursion screen,150.0
+adjacent_observations,2019,2020,335,Inlet or inland excursion screen,230.0
+adjacent_observations,2019,2020,355,Inlet or inland excursion screen,190.0
+adjacent_observations,2019,2020,365,Inlet or inland excursion screen,-20.0
+adjacent_observations,2019,2020,415,Large apparent offset: requires manual review,-220.0
+adjacent_observations,2019,2020,435,Inlet or inland excursion screen,50.0
+adjacent_observations,2019,2020,475,Inlet or inland excursion screen,40.0
+adjacent_observations,2019,2020,495,Inlet or inland excursion screen,-130.0
+adjacent_observations,2019,2020,525,Large apparent offset: requires manual review,-210.0
+adjacent_observations,2019,2020,545,Inlet or inland excursion screen,10.0
+adjacent_observations,2019,2020,555,Inlet or inland excursion screen,-330.0
+adjacent_observations,2019,2020,565,Inlet or inland excursion screen,-690.0
+adjacent_observations,2019,2020,575,Inlet or inland excursion screen,-370.0
+adjacent_observations,2019,2020,585,Inlet or inland excursion screen,-1200.0
+adjacent_observations,2019,2020,605,Inlet or inland excursion screen,-340.0
+adjacent_observations,2019,2020,615,Inlet or inland excursion screen,-480.0
+adjacent_observations,2019,2020,625,Large apparent offset: requires manual review,-560.0
+adjacent_observations,2019,2020,635,Large apparent offset: requires manual review,-550.0
+adjacent_observations,2019,2020,645,Large apparent offset: requires manual review,-610.0
+adjacent_observations,2019,2020,655,Inlet or inland excursion screen,-1420.0
+adjacent_observations,2019,2020,665,Inlet or inland excursion screen,-550.0
+adjacent_observations,2019,2020,675,Inlet or inland excursion screen,140.0
+adjacent_observations,2019,2020,685,Large apparent offset: requires manual review,-290.0
+vs_baseline,2015,2021,5,Large apparent offset: requires manual review,3890.0
+vs_baseline,2015,2021,15,Inlet or inland excursion screen,3810.0
+vs_baseline,2015,2021,25,Inlet or inland excursion screen,3120.0
+vs_baseline,2015,2021,35,Inlet or inland excursion screen,-2610.0
+vs_baseline,2015,2021,45,Large apparent offset: requires manual review,4040.0
+vs_baseline,2015,2021,55,Large apparent offset: requires manual review,3960.0
+vs_baseline,2015,2021,65,Large apparent offset: requires manual review,4060.0
+vs_baseline,2015,2021,75,Large apparent offset: requires manual review,1080.0
+vs_baseline,2015,2021,85,Inlet or inland excursion screen,4180.0
+vs_baseline,2015,2021,95,Inlet or inland excursion screen,3020.0
+vs_baseline,2015,2021,105,Inlet or inland excursion screen,2910.0
+vs_baseline,2015,2021,115,Inlet or inland excursion screen,2980.0
+vs_baseline,2015,2021,125,Large apparent offset: requires manual review,3430.0
+vs_baseline,2015,2021,135,Inlet or inland excursion screen,2840.0
+vs_baseline,2015,2021,145,Inlet or inland excursion screen,60.0
+vs_baseline,2015,2021,155,Inlet or inland excursion screen,800.0
+vs_baseline,2015,2021,165,Large apparent offset: requires manual review,3780.0
+vs_baseline,2015,2021,175,Large apparent offset: requires manual review,3890.0
+vs_baseline,2015,2021,185,Inlet or inland excursion screen,3450.0
+vs_baseline,2015,2021,195,Inlet or inland excursion screen,3410.0
+vs_baseline,2015,2021,205,Inlet or inland excursion screen,4410.0
+vs_baseline,2015,2021,215,Large apparent offset: requires manual review,570.0
+vs_baseline,2015,2021,225,Inlet or inland excursion screen,2560.0
+vs_baseline,2015,2021,235,Inlet or inland excursion screen,3940.0
+vs_baseline,2015,2021,245,Inlet or inland excursion screen,2880.0
+vs_baseline,2015,2021,255,Inlet or inland excursion screen,4220.0
+vs_baseline,2015,2021,265,Inlet or inland excursion screen,4040.0
+vs_baseline,2015,2021,275,Large apparent offset: requires manual review,3370.0
+vs_baseline,2015,2021,285,Inlet or inland excursion screen,2790.0
+vs_baseline,2015,2021,295,Inlet or inland excursion screen,2020.0
+vs_baseline,2015,2021,305,Inlet or inland excursion screen,3760.0
+vs_baseline,2015,2021,315,Large apparent offset: requires manual review,3180.0
+vs_baseline,2015,2021,325,Inlet or inland excursion screen,2870.0
+vs_baseline,2015,2021,335,Inlet or inland excursion screen,340.0
+vs_baseline,2015,2021,345,Inlet or inland excursion screen,2870.0
+vs_baseline,2015,2021,355,Inlet or inland excursion screen,1930.0
+vs_baseline,2015,2021,365,Inlet or inland excursion screen,2250.0
+vs_baseline,2015,2021,375,Inlet or inland excursion screen,1930.0
+vs_baseline,2015,2021,385,Large apparent offset: requires manual review,2650.0
+vs_baseline,2015,2021,395,Large apparent offset: requires manual review,2680.0
+vs_baseline,2015,2021,405,Large apparent offset: requires manual review,2610.0
+vs_baseline,2015,2021,415,Inlet or inland excursion screen,-2070.0
+vs_baseline,2015,2021,425,Inlet or inland excursion screen,20.0
+vs_baseline,2015,2021,435,Inlet or inland excursion screen,180.0
+vs_baseline,2015,2021,455,Inlet or inland excursion screen,90.0
+vs_baseline,2015,2021,465,Inlet or inland excursion screen,-2190.0
+vs_baseline,2015,2021,475,Inlet or inland excursion screen,-10.0
+vs_baseline,2015,2021,485,Inlet or inland excursion screen,170.0
+vs_baseline,2015,2021,495,Inlet or inland excursion screen,2360.0
+vs_baseline,2015,2021,505,Inlet or inland excursion screen,280.0
+vs_baseline,2015,2021,515,Inlet or inland excursion screen,-420.0
+vs_baseline,2015,2021,525,Inlet or inland excursion screen,1480.0
+vs_baseline,2015,2021,535,Inlet or inland excursion screen,1850.0
+vs_baseline,2015,2021,545,Large apparent offset: requires manual review,1430.0
+vs_baseline,2015,2021,555,Large apparent offset: requires manual review,1670.0
+vs_baseline,2015,2021,565,Inlet or inland excursion screen,1010.0
+vs_baseline,2015,2021,575,Inlet or inland excursion screen,1610.0
+vs_baseline,2015,2021,585,Inlet or inland excursion screen,1610.0
+vs_baseline,2015,2021,595,Inlet or inland excursion screen,2140.0
+vs_baseline,2015,2021,605,Inlet or inland excursion screen,1540.0
+vs_baseline,2015,2021,615,Inlet or inland excursion screen,1850.0
+vs_baseline,2015,2021,625,Inlet or inland excursion screen,280.0
+vs_baseline,2015,2021,635,Large apparent offset: requires manual review,770.0
+vs_baseline,2015,2021,645,Large apparent offset: requires manual review,480.0
+vs_baseline,2015,2021,655,Inlet or inland excursion screen,-10.0
+vs_baseline,2015,2021,665,Inlet or inland excursion screen,770.0
+vs_baseline,2015,2021,675,Inlet or inland excursion screen,840.0
+vs_baseline,2015,2021,685,Large apparent offset: requires manual review,700.0
+vs_baseline,2015,2021,695,Large apparent offset: requires manual review,600.0
+vs_baseline,2015,2021,705,Inlet or inland excursion screen,350.0
+vs_baseline,2015,2021,715,Large apparent offset: requires manual review,480.0
+vs_baseline,2015,2021,725,Inlet or inland excursion screen,70.0
+vs_baseline,2015,2021,735,Large apparent offset: requires manual review,400.0
+vs_baseline,2015,2021,745,Large apparent offset: requires manual review,470.0
+vs_baseline,2015,2021,765,Inlet or inland excursion screen,230.0
+adjacent_observations,2020,2021,5,Large apparent offset: requires manual review,3830.0
+adjacent_observations,2020,2021,15,Inlet or inland excursion screen,3800.0
+adjacent_observations,2020,2021,25,Inlet or inland excursion screen,3110.0
+adjacent_observations,2020,2021,35,Inlet or inland excursion screen,90.0
+adjacent_observations,2020,2021,45,Large apparent offset: requires manual review,4030.0
+adjacent_observations,2020,2021,55,Large apparent offset: requires manual review,3960.0
+adjacent_observations,2020,2021,65,Large apparent offset: requires manual review,4050.0
+adjacent_observations,2020,2021,75,Large apparent offset: requires manual review,3900.0
+adjacent_observations,2020,2021,85,Large apparent offset: requires manual review,3900.0
+adjacent_observations,2020,2021,95,Inlet or inland excursion screen,3030.0
+adjacent_observations,2020,2021,105,Inlet or inland excursion screen,2910.0
+adjacent_observations,2020,2021,115,Inlet or inland excursion screen,3080.0
+adjacent_observations,2020,2021,125,Large apparent offset: requires manual review,3460.0
+adjacent_observations,2020,2021,135,Inlet or inland excursion screen,2860.0
+adjacent_observations,2020,2021,145,Inlet or inland excursion screen,70.0
+adjacent_observations,2020,2021,155,Inlet or inland excursion screen,3600.0
+adjacent_observations,2020,2021,165,Large apparent offset: requires manual review,3750.0
+adjacent_observations,2020,2021,175,Large apparent offset: requires manual review,3840.0
+adjacent_observations,2020,2021,185,Inlet or inland excursion screen,3420.0
+adjacent_observations,2020,2021,195,Inlet or inland excursion screen,3450.0
+adjacent_observations,2020,2021,205,Inlet or inland excursion screen,3400.0
+adjacent_observations,2020,2021,215,Large apparent offset: requires manual review,3430.0
+adjacent_observations,2020,2021,225,Inlet or inland excursion screen,2530.0
+adjacent_observations,2020,2021,235,Large apparent offset: requires manual review,3470.0
+adjacent_observations,2020,2021,245,Inlet or inland excursion screen,2880.0
+adjacent_observations,2020,2021,255,Inlet or inland excursion screen,2970.0
+adjacent_observations,2020,2021,265,Large apparent offset: requires manual review,3360.0
+adjacent_observations,2020,2021,275,Large apparent offset: requires manual review,3440.0
+adjacent_observations,2020,2021,285,Inlet or inland excursion screen,2840.0
+adjacent_observations,2020,2021,295,Inlet or inland excursion screen,2000.0
+adjacent_observations,2020,2021,305,Large apparent offset: requires manual review,3180.0
+adjacent_observations,2020,2021,315,Large apparent offset: requires manual review,3180.0
+adjacent_observations,2020,2021,325,Inlet or inland excursion screen,2830.0
+adjacent_observations,2020,2021,335,Inlet or inland excursion screen,300.0
+adjacent_observations,2020,2021,345,Large apparent offset: requires manual review,2820.0
+adjacent_observations,2020,2021,355,Inlet or inland excursion screen,1900.0
+adjacent_observations,2020,2021,365,Inlet or inland excursion screen,2300.0
+adjacent_observations,2020,2021,375,Inlet or inland excursion screen,1890.0
+adjacent_observations,2020,2021,385,Large apparent offset: requires manual review,2730.0
+adjacent_observations,2020,2021,395,Large apparent offset: requires manual review,2740.0
+adjacent_observations,2020,2021,405,Large apparent offset: requires manual review,2670.0
+adjacent_observations,2020,2021,415,Inlet or inland excursion screen,-1970.0
+adjacent_observations,2020,2021,425,Inlet or inland excursion screen,100.0
+adjacent_observations,2020,2021,435,Inlet or inland excursion screen,40.0
+adjacent_observations,2020,2021,455,Inlet or inland excursion screen,120.0
+adjacent_observations,2020,2021,465,Inlet or inland excursion screen,60.0
+adjacent_observations,2020,2021,475,Inlet or inland excursion screen,100.0
+adjacent_observations,2020,2021,485,Inlet or inland excursion screen,280.0
+adjacent_observations,2020,2021,495,Large apparent offset: requires manual review,2160.0
+adjacent_observations,2020,2021,505,Inlet or inland excursion screen,430.0
+adjacent_observations,2020,2021,515,Inlet or inland excursion screen,1490.0
+adjacent_observations,2020,2021,525,Inlet or inland excursion screen,1570.0
+adjacent_observations,2020,2021,535,Large apparent offset: requires manual review,1820.0
+adjacent_observations,2020,2021,545,Large apparent offset: requires manual review,1690.0
+adjacent_observations,2020,2021,555,Large apparent offset: requires manual review,1930.0
+adjacent_observations,2020,2021,565,Inlet or inland excursion screen,1600.0
+adjacent_observations,2020,2021,575,Inlet or inland excursion screen,1580.0
+adjacent_observations,2020,2021,585,Inlet or inland excursion screen,1990.0
+adjacent_observations,2020,2021,595,Large apparent offset: requires manual review,1360.0
+adjacent_observations,2020,2021,605,Inlet or inland excursion screen,760.0
+adjacent_observations,2020,2021,615,Large apparent offset: requires manual review,1110.0
+adjacent_observations,2020,2021,625,Inlet or inland excursion screen,640.0
+adjacent_observations,2020,2021,635,Large apparent offset: requires manual review,1020.0
+adjacent_observations,2020,2021,645,Large apparent offset: requires manual review,1040.0
+adjacent_observations,2020,2021,655,Inlet or inland excursion screen,1350.0
+adjacent_observations,2020,2021,665,Inlet or inland excursion screen,1310.0
+adjacent_observations,2020,2021,675,Inlet or inland excursion screen,530.0
+adjacent_observations,2020,2021,685,Large apparent offset: requires manual review,660.0
+adjacent_observations,2020,2021,695,Large apparent offset: requires manual review,560.0
+adjacent_observations,2020,2021,705,Inlet or inland excursion screen,300.0
+adjacent_observations,2020,2021,715,Large apparent offset: requires manual review,540.0
+adjacent_observations,2020,2021,725,Inlet or inland excursion screen,90.0
+adjacent_observations,2020,2021,735,Large apparent offset: requires manual review,400.0
+adjacent_observations,2020,2021,745,Large apparent offset: requires manual review,470.0
+adjacent_observations,2020,2021,765,Inlet or inland excursion screen,240.0
+adjacent_observations,2020,2021,775,Large apparent offset: requires manual review,300.0
+vs_baseline,2015,2022,35,Large apparent offset: requires manual review,-2700.0
+vs_baseline,2015,2022,55,Inlet or inland excursion screen,-320.0
+vs_baseline,2015,2022,65,Inlet or inland excursion screen,-260.0
+vs_baseline,2015,2022,75,Inlet or inland excursion screen,-3020.0
+vs_baseline,2015,2022,85,Inlet or inland excursion screen,360.0
+vs_baseline,2015,2022,155,Inlet or inland excursion screen,-3620.0
+vs_baseline,2015,2022,175,Inlet or inland excursion screen,-280.0
+vs_baseline,2015,2022,205,Inlet or inland excursion screen,1110.0
+vs_baseline,2015,2022,215,Large apparent offset: requires manual review,-2760.0
+vs_baseline,2015,2022,235,Inlet or inland excursion screen,570.0
+vs_baseline,2015,2022,255,Inlet or inland excursion screen,1050.0
+vs_baseline,2015,2022,265,Inlet or inland excursion screen,190.0
+vs_baseline,2015,2022,285,Inlet or inland excursion screen,-370.0
+vs_baseline,2015,2022,305,Inlet or inland excursion screen,710.0
+vs_baseline,2015,2022,325,Inlet or inland excursion screen,-140.0
+vs_baseline,2015,2022,335,Inlet or inland excursion screen,-170.0
+vs_baseline,2015,2022,345,Inlet or inland excursion screen,-210.0
+vs_baseline,2015,2022,375,Inlet or inland excursion screen,110.0
+vs_baseline,2015,2022,385,Inlet or inland excursion screen,-1970.0
+vs_baseline,2015,2022,415,Inlet or inland excursion screen,-140.0
+vs_baseline,2015,2022,425,Inlet or inland excursion screen,-160.0
+vs_baseline,2015,2022,435,Inlet or inland excursion screen,240.0
+vs_baseline,2015,2022,445,Inlet or inland excursion screen,-120.0
+vs_baseline,2015,2022,465,Large apparent offset: requires manual review,-2150.0
+vs_baseline,2015,2022,495,Inlet or inland excursion screen,130.0
+vs_baseline,2015,2022,515,Inlet or inland excursion screen,-2000.0
+vs_baseline,2015,2022,525,Inlet or inland excursion screen,-230.0
+vs_baseline,2015,2022,535,Inlet or inland excursion screen,-230.0
+vs_baseline,2015,2022,555,Inlet or inland excursion screen,-290.0
+vs_baseline,2015,2022,575,Inlet or inland excursion screen,790.0
+vs_baseline,2015,2022,585,Inlet or inland excursion screen,870.0
+vs_baseline,2015,2022,595,Inlet or inland excursion screen,800.0
+vs_baseline,2015,2022,605,Inlet or inland excursion screen,1140.0
+vs_baseline,2015,2022,615,Inlet or inland excursion screen,690.0
+vs_baseline,2015,2022,635,Large apparent offset: requires manual review,320.0
+vs_baseline,2015,2022,645,Large apparent offset: requires manual review,-610.0
+vs_baseline,2015,2022,655,Inlet or inland excursion screen,-710.0
+vs_baseline,2015,2022,665,Inlet or inland excursion screen,100.0
+vs_baseline,2015,2022,675,No stable paired crossing,
+vs_baseline,2015,2022,685,Large apparent offset: requires manual review,230.0
+vs_baseline,2015,2022,695,Large apparent offset: requires manual review,250.0
+adjacent_observations,2021,2022,5,Large apparent offset: requires manual review,-3880.0
+adjacent_observations,2021,2022,15,Inlet or inland excursion screen,-3840.0
+adjacent_observations,2021,2022,25,Inlet or inland excursion screen,-3050.0
+adjacent_observations,2021,2022,35,Inlet or inland excursion screen,-90.0
+adjacent_observations,2021,2022,45,Large apparent offset: requires manual review,-3950.0
+adjacent_observations,2021,2022,55,Inlet or inland excursion screen,-4280.0
+adjacent_observations,2021,2022,65,Inlet or inland excursion screen,-4320.0
+adjacent_observations,2021,2022,75,Inlet or inland excursion screen,-4100.0
+adjacent_observations,2021,2022,85,Large apparent offset: requires manual review,-3820.0
+adjacent_observations,2021,2022,95,Inlet or inland excursion screen,-2950.0
+adjacent_observations,2021,2022,105,Inlet or inland excursion screen,-2930.0
+adjacent_observations,2021,2022,115,Inlet or inland excursion screen,-3050.0
+adjacent_observations,2021,2022,125,Large apparent offset: requires manual review,-3440.0
+adjacent_observations,2021,2022,135,Inlet or inland excursion screen,-2780.0
+adjacent_observations,2021,2022,145,Inlet or inland excursion screen,-70.0
+adjacent_observations,2021,2022,155,Inlet or inland excursion screen,-4420.0
+adjacent_observations,2021,2022,165,Large apparent offset: requires manual review,-3700.0
+adjacent_observations,2021,2022,175,Inlet or inland excursion screen,-4170.0
+adjacent_observations,2021,2022,185,Inlet or inland excursion screen,-3380.0
+adjacent_observations,2021,2022,195,Inlet or inland excursion screen,-3430.0
+adjacent_observations,2021,2022,205,Inlet or inland excursion screen,-3300.0
+adjacent_observations,2021,2022,215,Large apparent offset: requires manual review,-3330.0
+adjacent_observations,2021,2022,225,Inlet or inland excursion screen,-2460.0
+adjacent_observations,2021,2022,235,Large apparent offset: requires manual review,-3370.0
+adjacent_observations,2021,2022,245,Inlet or inland excursion screen,-2770.0
+adjacent_observations,2021,2022,255,Inlet or inland excursion screen,-3170.0
+adjacent_observations,2021,2022,265,Inlet or inland excursion screen,-3850.0
+adjacent_observations,2021,2022,275,Large apparent offset: requires manual review,-3320.0
+adjacent_observations,2021,2022,285,Inlet or inland excursion screen,-3160.0
+adjacent_observations,2021,2022,295,Inlet or inland excursion screen,-2080.0
+adjacent_observations,2021,2022,305,Large apparent offset: requires manual review,-3050.0
+adjacent_observations,2021,2022,315,Large apparent offset: requires manual review,-3040.0
+adjacent_observations,2021,2022,325,Inlet or inland excursion screen,-3010.0
+adjacent_observations,2021,2022,335,Inlet or inland excursion screen,-510.0
+adjacent_observations,2021,2022,345,Inlet or inland excursion screen,-3080.0
+adjacent_observations,2021,2022,355,Inlet or inland excursion screen,-1830.0
+adjacent_observations,2021,2022,365,Inlet or inland excursion screen,-2150.0
+adjacent_observations,2021,2022,375,Inlet or inland excursion screen,-1820.0
+adjacent_observations,2021,2022,385,Inlet or inland excursion screen,-4620.0
+adjacent_observations,2021,2022,395,Large apparent offset: requires manual review,-2610.0
+adjacent_observations,2021,2022,405,Large apparent offset: requires manual review,-2550.0
+adjacent_observations,2021,2022,415,Inlet or inland excursion screen,1930.0
+adjacent_observations,2021,2022,425,Inlet or inland excursion screen,-180.0
+adjacent_observations,2021,2022,435,Inlet or inland excursion screen,60.0
+adjacent_observations,2021,2022,445,Inlet or inland excursion screen,-240.0
+adjacent_observations,2021,2022,455,Inlet or inland excursion screen,50.0
+adjacent_observations,2021,2022,465,Inlet or inland excursion screen,40.0
+adjacent_observations,2021,2022,475,Inlet or inland excursion screen,-160.0
+adjacent_observations,2021,2022,485,Inlet or inland excursion screen,-160.0
+adjacent_observations,2021,2022,495,Large apparent offset: requires manual review,-2230.0
+adjacent_observations,2021,2022,505,Inlet or inland excursion screen,-300.0
+adjacent_observations,2021,2022,515,Inlet or inland excursion screen,-1580.0
+adjacent_observations,2021,2022,525,Inlet or inland excursion screen,-1710.0
+adjacent_observations,2021,2022,535,Inlet or inland excursion screen,-2080.0
+adjacent_observations,2021,2022,545,Large apparent offset: requires manual review,-1230.0
+adjacent_observations,2021,2022,555,Inlet or inland excursion screen,-1960.0
+adjacent_observations,2021,2022,565,Inlet or inland excursion screen,-910.0
+adjacent_observations,2021,2022,575,Inlet or inland excursion screen,-820.0
+adjacent_observations,2021,2022,585,Inlet or inland excursion screen,-740.0
+adjacent_observations,2021,2022,595,Inlet or inland excursion screen,-1340.0
+adjacent_observations,2021,2022,605,Inlet or inland excursion screen,-400.0
+adjacent_observations,2021,2022,615,Inlet or inland excursion screen,-1160.0
+adjacent_observations,2021,2022,625,Inlet or inland excursion screen,-240.0
+adjacent_observations,2021,2022,635,Large apparent offset: requires manual review,-450.0
+adjacent_observations,2021,2022,645,Large apparent offset: requires manual review,-1090.0
+adjacent_observations,2021,2022,655,Inlet or inland excursion screen,-700.0
+adjacent_observations,2021,2022,665,Inlet or inland excursion screen,-670.0
+adjacent_observations,2021,2022,675,No stable paired crossing,
+adjacent_observations,2021,2022,685,Large apparent offset: requires manual review,-470.0
+adjacent_observations,2021,2022,695,Large apparent offset: requires manual review,-350.0
+adjacent_observations,2021,2022,705,Inlet or inland excursion screen,-330.0
+adjacent_observations,2021,2022,715,Large apparent offset: requires manual review,-570.0
+adjacent_observations,2021,2022,725,Inlet or inland excursion screen,-100.0
+adjacent_observations,2021,2022,735,Large apparent offset: requires manual review,-400.0
+adjacent_observations,2021,2022,745,Large apparent offset: requires manual review,-470.0
+adjacent_observations,2021,2022,765,Inlet or inland excursion screen,-260.0
+vs_baseline,2015,2023,35,Large apparent offset: requires manual review,-2590.0
+vs_baseline,2015,2023,45,Inlet or inland excursion screen,-300.0
+vs_baseline,2015,2023,75,Inlet or inland excursion screen,-3060.0
+vs_baseline,2015,2023,85,Inlet or inland excursion screen,380.0
+vs_baseline,2015,2023,95,Inlet or inland excursion screen,-210.0
+vs_baseline,2015,2023,125,Inlet or inland excursion screen,-70.0
+vs_baseline,2015,2023,135,Inlet or inland excursion screen,-70.0
+vs_baseline,2015,2023,155,Inlet or inland excursion screen,-2880.0
+vs_baseline,2015,2023,175,Inlet or inland excursion screen,-110.0
+vs_baseline,2015,2023,205,Inlet or inland excursion screen,1060.0
+vs_baseline,2015,2023,215,Large apparent offset: requires manual review,-2830.0
+vs_baseline,2015,2023,235,Inlet or inland excursion screen,510.0
+vs_baseline,2015,2023,255,Inlet or inland excursion screen,1170.0
+vs_baseline,2015,2023,265,Inlet or inland excursion screen,780.0
+vs_baseline,2015,2023,305,Inlet or inland excursion screen,680.0
+vs_baseline,2015,2023,315,Inlet or inland excursion screen,-50.0
+vs_baseline,2015,2023,325,Inlet or inland excursion screen,-30.0
+vs_baseline,2015,2023,345,Inlet or inland excursion screen,220.0
+vs_baseline,2015,2023,375,Inlet or inland excursion screen,180.0
+vs_baseline,2015,2023,435,Inlet or inland excursion screen,280.0
+vs_baseline,2015,2023,455,Inlet or inland excursion screen,-130.0
+vs_baseline,2015,2023,465,Large apparent offset: requires manual review,-2100.0
+vs_baseline,2015,2023,495,Inlet or inland excursion screen,340.0
+vs_baseline,2015,2023,515,Large apparent offset: requires manual review,-1760.0
+vs_baseline,2015,2023,535,Inlet or inland excursion screen,190.0
+vs_baseline,2015,2023,555,Inlet or inland excursion screen,-190.0
+vs_baseline,2015,2023,565,Inlet or inland excursion screen,-330.0
+vs_baseline,2015,2023,575,Inlet or inland excursion screen,690.0
+vs_baseline,2015,2023,585,Inlet or inland excursion screen,850.0
+vs_baseline,2015,2023,595,Inlet or inland excursion screen,1300.0
+vs_baseline,2015,2023,605,Inlet or inland excursion screen,1130.0
+vs_baseline,2015,2023,615,Inlet or inland excursion screen,1040.0
+vs_baseline,2015,2023,625,Inlet or inland excursion screen,-330.0
+vs_baseline,2015,2023,635,Inlet or inland excursion screen,-330.0
+vs_baseline,2015,2023,645,Inlet or inland excursion screen,-90.0
+vs_baseline,2015,2023,665,Inlet or inland excursion screen,800.0
+vs_baseline,2015,2023,675,Inlet or inland excursion screen,660.0
+vs_baseline,2015,2023,685,Large apparent offset: requires manual review,270.0
+vs_baseline,2015,2023,695,Large apparent offset: requires manual review,250.0
+vs_baseline,2015,2023,705,Inlet or inland excursion screen,50.0
+vs_baseline,2015,2023,755,Inlet or inland excursion screen,-480.0
+vs_baseline,2015,2023,765,Inlet or inland excursion screen,-30.0
+adjacent_observations,2022,2023,45,Inlet or inland excursion screen,-390.0
+adjacent_observations,2022,2023,55,Inlet or inland excursion screen,430.0
+adjacent_observations,2022,2023,65,Inlet or inland excursion screen,260.0
+adjacent_observations,2022,2023,75,Inlet or inland excursion screen,-40.0
+adjacent_observations,2022,2023,95,Inlet or inland excursion screen,-280.0
+adjacent_observations,2022,2023,125,Inlet or inland excursion screen,-60.0
+adjacent_observations,2022,2023,135,Inlet or inland excursion screen,-130.0
+adjacent_observations,2022,2023,155,Inlet or inland excursion screen,740.0
+adjacent_observations,2022,2023,175,Inlet or inland excursion screen,170.0
+adjacent_observations,2022,2023,255,Inlet or inland excursion screen,120.0
+adjacent_observations,2022,2023,265,Inlet or inland excursion screen,590.0
+adjacent_observations,2022,2023,285,Inlet or inland excursion screen,460.0
+adjacent_observations,2022,2023,315,Inlet or inland excursion screen,-190.0
+adjacent_observations,2022,2023,325,Inlet or inland excursion screen,110.0
+adjacent_observations,2022,2023,335,Inlet or inland excursion screen,320.0
+adjacent_observations,2022,2023,345,Inlet or inland excursion screen,430.0
+adjacent_observations,2022,2023,385,Inlet or inland excursion screen,2030.0
+adjacent_observations,2022,2023,415,Inlet or inland excursion screen,170.0
+adjacent_observations,2022,2023,425,Inlet or inland excursion screen,160.0
+adjacent_observations,2022,2023,445,Inlet or inland excursion screen,260.0
+adjacent_observations,2022,2023,455,Inlet or inland excursion screen,-270.0
+adjacent_observations,2022,2023,475,Large apparent offset: requires manual review,210.0
+adjacent_observations,2022,2023,495,Large apparent offset: requires manual review,210.0
+adjacent_observations,2022,2023,515,Inlet or inland excursion screen,240.0
+adjacent_observations,2022,2023,525,Inlet or inland excursion screen,370.0
+adjacent_observations,2022,2023,535,Inlet or inland excursion screen,420.0
+adjacent_observations,2022,2023,545,Large apparent offset: requires manual review,-250.0
+adjacent_observations,2022,2023,555,Inlet or inland excursion screen,100.0
+adjacent_observations,2022,2023,565,Inlet or inland excursion screen,-430.0
+adjacent_observations,2022,2023,595,Inlet or inland excursion screen,500.0
+adjacent_observations,2022,2023,615,Inlet or inland excursion screen,350.0
+adjacent_observations,2022,2023,625,Inlet or inland excursion screen,-370.0
+adjacent_observations,2022,2023,635,Inlet or inland excursion screen,-650.0
+adjacent_observations,2022,2023,645,Inlet or inland excursion screen,520.0
+adjacent_observations,2022,2023,655,Inlet or inland excursion screen,780.0
+adjacent_observations,2022,2023,665,Inlet or inland excursion screen,700.0
+adjacent_observations,2022,2023,675,No stable paired crossing,
+adjacent_observations,2022,2023,705,Inlet or inland excursion screen,30.0
+adjacent_observations,2022,2023,755,Inlet or inland excursion screen,-490.0
+adjacent_observations,2022,2023,765,Inlet or inland excursion screen,0.0
+vs_baseline,2015,2024,35,Large apparent offset: requires manual review,-2710.0
+vs_baseline,2015,2024,65,Inlet or inland excursion screen,-670.0
+vs_baseline,2015,2024,75,Inlet or inland excursion screen,-3510.0
+vs_baseline,2015,2024,85,Inlet or inland excursion screen,90.0
+vs_baseline,2015,2024,115,Large apparent offset: requires manual review,-310.0
+vs_baseline,2015,2024,145,Inlet or inland excursion screen,-790.0
+vs_baseline,2015,2024,155,Inlet or inland excursion screen,-4510.0
+vs_baseline,2015,2024,165,Inlet or inland excursion screen,-850.0
+vs_baseline,2015,2024,175,Inlet or inland excursion screen,-1960.0
+vs_baseline,2015,2024,185,Large apparent offset: requires manual review,-860.0
+vs_baseline,2015,2024,195,Inlet or inland excursion screen,-960.0
+vs_baseline,2015,2024,205,Inlet or inland excursion screen,790.0
+vs_baseline,2015,2024,215,Inlet or inland excursion screen,-3850.0
+vs_baseline,2015,2024,235,Inlet or inland excursion screen,330.0
+vs_baseline,2015,2024,245,Large apparent offset: requires manual review,-360.0
+vs_baseline,2015,2024,255,Inlet or inland excursion screen,840.0
+vs_baseline,2015,2024,265,Inlet or inland excursion screen,-880.0
+vs_baseline,2015,2024,275,Inlet or inland excursion screen,-570.0
+vs_baseline,2015,2024,305,Inlet or inland excursion screen,510.0
+vs_baseline,2015,2024,325,Inlet or inland excursion screen,-2400.0
+vs_baseline,2015,2024,335,Inlet or inland excursion screen,-2900.0
+vs_baseline,2015,2024,345,Inlet or inland excursion screen,-230.0
+vs_baseline,2015,2024,375,Inlet or inland excursion screen,-10.0
+vs_baseline,2015,2024,405,Inlet or inland excursion screen,-3030.0
+vs_baseline,2015,2024,435,Inlet or inland excursion screen,100.0
+vs_baseline,2015,2024,455,Inlet or inland excursion screen,-3220.0
+vs_baseline,2015,2024,465,Inlet or inland excursion screen,-5530.0
+vs_baseline,2015,2024,495,Inlet or inland excursion screen,160.0
+vs_baseline,2015,2024,515,Large apparent offset: requires manual review,-2020.0
+vs_baseline,2015,2024,535,Inlet or inland excursion screen,-570.0
+vs_baseline,2015,2024,545,Large apparent offset: requires manual review,-230.0
+vs_baseline,2015,2024,555,Inlet or inland excursion screen,-2060.0
+vs_baseline,2015,2024,565,Inlet or inland excursion screen,-2010.0
+vs_baseline,2015,2024,575,Inlet or inland excursion screen,460.0
+vs_baseline,2015,2024,585,Inlet or inland excursion screen,240.0
+vs_baseline,2015,2024,595,Inlet or inland excursion screen,-730.0
+vs_baseline,2015,2024,605,Inlet or inland excursion screen,-510.0
+vs_baseline,2015,2024,615,Inlet or inland excursion screen,-480.0
+vs_baseline,2015,2024,625,Inlet or inland excursion screen,-1400.0
+vs_baseline,2015,2024,635,Large apparent offset: requires manual review,-580.0
+vs_baseline,2015,2024,645,Inlet or inland excursion screen,-1410.0
+vs_baseline,2015,2024,655,Inlet or inland excursion screen,-1350.0
+vs_baseline,2015,2024,665,Inlet or inland excursion screen,-520.0
+vs_baseline,2015,2024,675,Inlet or inland excursion screen,130.0
+vs_baseline,2015,2024,685,Large apparent offset: requires manual review,-280.0
+vs_baseline,2015,2024,695,Inlet or inland excursion screen,-370.0
+vs_baseline,2015,2024,705,Inlet or inland excursion screen,-560.0
+vs_baseline,2015,2024,765,Inlet or inland excursion screen,-110.0
+adjacent_observations,2023,2024,45,Inlet or inland excursion screen,290.0
+adjacent_observations,2023,2024,65,Inlet or inland excursion screen,-670.0
+adjacent_observations,2023,2024,75,Inlet or inland excursion screen,-450.0
+adjacent_observations,2023,2024,85,Large apparent offset: requires manual review,-290.0
+adjacent_observations,2023,2024,95,Inlet or inland excursion screen,40.0
+adjacent_observations,2023,2024,105,Large apparent offset: requires manual review,-270.0
+adjacent_observations,2023,2024,115,Large apparent offset: requires manual review,-440.0
+adjacent_observations,2023,2024,125,Inlet or inland excursion screen,-10.0
+adjacent_observations,2023,2024,135,Inlet or inland excursion screen,-10.0
+adjacent_observations,2023,2024,145,Inlet or inland excursion screen,-960.0
+adjacent_observations,2023,2024,155,Inlet or inland excursion screen,-1630.0
+adjacent_observations,2023,2024,165,Inlet or inland excursion screen,-900.0
+adjacent_observations,2023,2024,175,Inlet or inland excursion screen,-1850.0
+adjacent_observations,2023,2024,185,Large apparent offset: requires manual review,-950.0
+adjacent_observations,2023,2024,195,Inlet or inland excursion screen,-980.0
+adjacent_observations,2023,2024,205,Large apparent offset: requires manual review,-270.0
+adjacent_observations,2023,2024,215,Inlet or inland excursion screen,-1020.0
+adjacent_observations,2023,2024,245,Large apparent offset: requires manual review,-440.0
+adjacent_observations,2023,2024,255,Inlet or inland excursion screen,-330.0
+adjacent_observations,2023,2024,265,Inlet or inland excursion screen,-1660.0
+adjacent_observations,2023,2024,275,Inlet or inland excursion screen,-600.0
+adjacent_observations,2023,2024,315,Inlet or inland excursion screen,-110.0
+adjacent_observations,2023,2024,325,Inlet or inland excursion screen,-2370.0
+adjacent_observations,2023,2024,335,Inlet or inland excursion screen,-3050.0
+adjacent_observations,2023,2024,345,Inlet or inland excursion screen,-450.0
+adjacent_observations,2023,2024,405,Inlet or inland excursion screen,-3060.0
+adjacent_observations,2023,2024,445,Large apparent offset: requires manual review,-230.0
+adjacent_observations,2023,2024,455,Inlet or inland excursion screen,-3090.0
+adjacent_observations,2023,2024,465,Inlet or inland excursion screen,-3430.0
+adjacent_observations,2023,2024,505,Large apparent offset: requires manual review,-220.0
+adjacent_observations,2023,2024,515,Large apparent offset: requires manual review,-260.0
+adjacent_observations,2023,2024,525,Large apparent offset: requires manual review,-280.0
+adjacent_observations,2023,2024,535,Inlet or inland excursion screen,-760.0
+adjacent_observations,2023,2024,555,Inlet or inland excursion screen,-1870.0
+adjacent_observations,2023,2024,565,Inlet or inland excursion screen,-1680.0
+adjacent_observations,2023,2024,575,Large apparent offset: requires manual review,-230.0
+adjacent_observations,2023,2024,585,Large apparent offset: requires manual review,-610.0
+adjacent_observations,2023,2024,595,Inlet or inland excursion screen,-2030.0
+adjacent_observations,2023,2024,605,Inlet or inland excursion screen,-1640.0
+adjacent_observations,2023,2024,615,Inlet or inland excursion screen,-1520.0
+adjacent_observations,2023,2024,625,Inlet or inland excursion screen,-1070.0
+adjacent_observations,2023,2024,635,Inlet or inland excursion screen,-250.0
+adjacent_observations,2023,2024,645,Inlet or inland excursion screen,-1320.0
+adjacent_observations,2023,2024,655,Inlet or inland excursion screen,-1420.0
+adjacent_observations,2023,2024,665,Inlet or inland excursion screen,-1320.0
+adjacent_observations,2023,2024,675,Large apparent offset: requires manual review,-530.0
+adjacent_observations,2023,2024,685,Large apparent offset: requires manual review,-550.0
+adjacent_observations,2023,2024,695,Inlet or inland excursion screen,-620.0
+adjacent_observations,2023,2024,705,Inlet or inland excursion screen,-610.0
+adjacent_observations,2023,2024,755,Inlet or inland excursion screen,510.0
+adjacent_observations,2023,2024,765,Inlet or inland excursion screen,-80.0
+adjacent_observations,2023,2024,775,Large apparent offset: requires manual review,-230.0
+vs_baseline,2015,2025,35,Large apparent offset: requires manual review,-2730.0
+vs_baseline,2015,2025,65,Inlet or inland excursion screen,-250.0
+vs_baseline,2015,2025,75,Inlet or inland excursion screen,-3060.0
+vs_baseline,2015,2025,85,Inlet or inland excursion screen,-120.0
+vs_baseline,2015,2025,105,Inlet or inland excursion screen,-570.0
+vs_baseline,2015,2025,115,Inlet or inland excursion screen,-760.0
+vs_baseline,2015,2025,125,Inlet or inland excursion screen,-560.0
+vs_baseline,2015,2025,145,Inlet or inland excursion screen,-290.0
+vs_baseline,2015,2025,155,Inlet or inland excursion screen,-4920.0
+vs_baseline,2015,2025,185,Inlet or inland excursion screen,-230.0
+vs_baseline,2015,2025,195,Inlet or inland excursion screen,-960.0
+vs_baseline,2015,2025,205,Inlet or inland excursion screen,740.0
+vs_baseline,2015,2025,215,Large apparent offset: requires manual review,-3120.0
+vs_baseline,2015,2025,225,Inlet or inland excursion screen,-220.0
+vs_baseline,2015,2025,235,Inlet or inland excursion screen,2370.0
+vs_baseline,2015,2025,245,Inlet or inland excursion screen,-390.0
+vs_baseline,2015,2025,255,Inlet or inland excursion screen,1170.0
+vs_baseline,2015,2025,265,Inlet or inland excursion screen,-550.0
+vs_baseline,2015,2025,305,Inlet or inland excursion screen,450.0
+vs_baseline,2015,2025,325,Inlet or inland excursion screen,-390.0
+vs_baseline,2015,2025,345,Inlet or inland excursion screen,100.0
+vs_baseline,2015,2025,375,Inlet or inland excursion screen,-330.0
+vs_baseline,2015,2025,385,Inlet or inland excursion screen,-450.0
+vs_baseline,2015,2025,395,Inlet or inland excursion screen,-860.0
+vs_baseline,2015,2025,435,Inlet or inland excursion screen,160.0
+vs_baseline,2015,2025,465,Large apparent offset: requires manual review,-2200.0
+vs_baseline,2015,2025,475,Inlet or inland excursion screen,-30.0
+vs_baseline,2015,2025,495,Inlet or inland excursion screen,110.0
+vs_baseline,2015,2025,515,Large apparent offset: requires manual review,-1840.0
+vs_baseline,2015,2025,525,Inlet or inland excursion screen,-220.0
+vs_baseline,2015,2025,535,Inlet or inland excursion screen,-210.0
+vs_baseline,2015,2025,545,Large apparent offset: requires manual review,-240.0
+vs_baseline,2015,2025,555,Inlet or inland excursion screen,-530.0
+vs_baseline,2015,2025,565,Inlet or inland excursion screen,-910.0
+vs_baseline,2015,2025,575,Inlet or inland excursion screen,660.0
+vs_baseline,2015,2025,585,Inlet or inland excursion screen,670.0
+vs_baseline,2015,2025,595,Inlet or inland excursion screen,20.0
+vs_baseline,2015,2025,605,Inlet or inland excursion screen,100.0
+vs_baseline,2015,2025,615,Inlet or inland excursion screen,820.0
+vs_baseline,2015,2025,625,Large apparent offset: requires manual review,-480.0
+vs_baseline,2015,2025,635,Inlet or inland excursion screen,-720.0
+vs_baseline,2015,2025,645,Inlet or inland excursion screen,-1240.0
+vs_baseline,2015,2025,655,Inlet or inland excursion screen,-660.0
+vs_baseline,2015,2025,665,Inlet or inland excursion screen,460.0
+vs_baseline,2015,2025,675,Inlet or inland excursion screen,560.0
+vs_baseline,2015,2025,685,Large apparent offset: requires manual review,690.0
+vs_baseline,2015,2025,715,Inlet or inland excursion screen,-450.0
+vs_baseline,2015,2025,765,Inlet or inland excursion screen,-150.0
+adjacent_observations,2024,2025,65,Inlet or inland excursion screen,420.0
+adjacent_observations,2024,2025,75,Inlet or inland excursion screen,450.0
+adjacent_observations,2024,2025,85,Inlet or inland excursion screen,-210.0
+adjacent_observations,2024,2025,105,Inlet or inland excursion screen,-400.0
+adjacent_observations,2024,2025,115,Inlet or inland excursion screen,-450.0
+adjacent_observations,2024,2025,125,Inlet or inland excursion screen,-480.0
+adjacent_observations,2024,2025,145,Inlet or inland excursion screen,500.0
+adjacent_observations,2024,2025,155,Inlet or inland excursion screen,-410.0
+adjacent_observations,2024,2025,165,Inlet or inland excursion screen,820.0
+adjacent_observations,2024,2025,175,Inlet or inland excursion screen,2000.0
+adjacent_observations,2024,2025,185,Inlet or inland excursion screen,630.0
+adjacent_observations,2024,2025,195,Inlet or inland excursion screen,0.0
+adjacent_observations,2024,2025,205,Inlet or inland excursion screen,-50.0
+adjacent_observations,2024,2025,215,Inlet or inland excursion screen,730.0
+adjacent_observations,2024,2025,225,Inlet or inland excursion screen,-110.0
+adjacent_observations,2024,2025,235,Large apparent offset: requires manual review,2040.0
+adjacent_observations,2024,2025,245,Inlet or inland excursion screen,-30.0
+adjacent_observations,2024,2025,255,Inlet or inland excursion screen,330.0
+adjacent_observations,2024,2025,265,Inlet or inland excursion screen,330.0
+adjacent_observations,2024,2025,275,Inlet or inland excursion screen,510.0
+adjacent_observations,2024,2025,325,Inlet or inland excursion screen,2010.0
+adjacent_observations,2024,2025,335,Inlet or inland excursion screen,2960.0
+adjacent_observations,2024,2025,345,Inlet or inland excursion screen,330.0
+adjacent_observations,2024,2025,375,Inlet or inland excursion screen,-320.0
+adjacent_observations,2024,2025,385,Inlet or inland excursion screen,-330.0
+adjacent_observations,2024,2025,395,Inlet or inland excursion screen,-780.0
+adjacent_observations,2024,2025,405,Inlet or inland excursion screen,3000.0
+adjacent_observations,2024,2025,455,Inlet or inland excursion screen,3270.0
+adjacent_observations,2024,2025,465,Inlet or inland excursion screen,3330.0
+adjacent_observations,2024,2025,475,Inlet or inland excursion screen,100.0
+adjacent_observations,2024,2025,485,Large apparent offset: requires manual review,220.0
+adjacent_observations,2024,2025,495,Inlet or inland excursion screen,-50.0
+adjacent_observations,2024,2025,505,Large apparent offset: requires manual review,240.0
+adjacent_observations,2024,2025,525,Inlet or inland excursion screen,-80.0
+adjacent_observations,2024,2025,535,Inlet or inland excursion screen,360.0
+adjacent_observations,2024,2025,555,Inlet or inland excursion screen,1530.0
+adjacent_observations,2024,2025,565,Inlet or inland excursion screen,1100.0
+adjacent_observations,2024,2025,585,Large apparent offset: requires manual review,430.0
+adjacent_observations,2024,2025,595,Inlet or inland excursion screen,750.0
+adjacent_observations,2024,2025,605,Inlet or inland excursion screen,610.0
+adjacent_observations,2024,2025,615,Inlet or inland excursion screen,1300.0
+adjacent_observations,2024,2025,625,Inlet or inland excursion screen,920.0
+adjacent_observations,2024,2025,635,Inlet or inland excursion screen,-140.0
+adjacent_observations,2024,2025,645,Inlet or inland excursion screen,170.0
+adjacent_observations,2024,2025,655,Inlet or inland excursion screen,690.0
+adjacent_observations,2024,2025,665,Inlet or inland excursion screen,980.0
+adjacent_observations,2024,2025,675,Large apparent offset: requires manual review,430.0
+adjacent_observations,2024,2025,685,Large apparent offset: requires manual review,970.0
+adjacent_observations,2024,2025,695,Inlet or inland excursion screen,550.0
+adjacent_observations,2024,2025,705,Inlet or inland excursion screen,750.0
+adjacent_observations,2024,2025,715,Inlet or inland excursion screen,-370.0
+adjacent_observations,2024,2025,765,Inlet or inland excursion screen,-40.0
+vs_baseline,2015,2026,5,Inlet or inland excursion screen,330.0
+vs_baseline,2015,2026,15,Large apparent offset: requires manual review,3920.0
+vs_baseline,2015,2026,25,Inlet or inland excursion screen,30.0
+vs_baseline,2015,2026,35,Inlet or inland excursion screen,-180.0
+vs_baseline,2015,2026,45,Inlet or inland excursion screen,-50.0
+vs_baseline,2015,2026,55,Inlet or inland excursion screen,2390.0
+vs_baseline,2015,2026,65,Large apparent offset: requires manual review,3920.0
+vs_baseline,2015,2026,75,Inlet or inland excursion screen,-440.0
+vs_baseline,2015,2026,85,Inlet or inland excursion screen,4040.0
+vs_baseline,2015,2026,95,Large apparent offset: requires manual review,3590.0
+vs_baseline,2015,2026,105,Inlet or inland excursion screen,-200.0
+vs_baseline,2015,2026,115,Large apparent offset: requires manual review,3360.0
+vs_baseline,2015,2026,125,Large apparent offset: requires manual review,2370.0
+vs_baseline,2015,2026,135,Inlet or inland excursion screen,0.0
+vs_baseline,2015,2026,145,Inlet or inland excursion screen,-180.0
+vs_baseline,2015,2026,155,Inlet or inland excursion screen,-2960.0
+vs_baseline,2015,2026,175,Inlet or inland excursion screen,-570.0
+vs_baseline,2015,2026,185,Large apparent offset: requires manual review,3840.0
+vs_baseline,2015,2026,205,Inlet or inland excursion screen,730.0
+vs_baseline,2015,2026,215,Inlet or inland excursion screen,-3840.0
+vs_baseline,2015,2026,225,Inlet or inland excursion screen,-430.0
+vs_baseline,2015,2026,235,Inlet or inland excursion screen,10.0
+vs_baseline,2015,2026,255,Inlet or inland excursion screen,830.0
+vs_baseline,2015,2026,265,Inlet or inland excursion screen,-960.0
+vs_baseline,2015,2026,275,Large apparent offset: requires manual review,3000.0
+vs_baseline,2015,2026,285,Large apparent offset: requires manual review,3080.0
+vs_baseline,2015,2026,295,Large apparent offset: requires manual review,1720.0
+vs_baseline,2015,2026,305,Inlet or inland excursion screen,180.0
+vs_baseline,2015,2026,315,Inlet or inland excursion screen,-410.0
+vs_baseline,2015,2026,335,Inlet or inland excursion screen,-340.0
+vs_baseline,2015,2026,345,Inlet or inland excursion screen,2770.0
+vs_baseline,2015,2026,355,Inlet or inland excursion screen,-270.0
+vs_baseline,2015,2026,365,Inlet or inland excursion screen,150.0
+vs_baseline,2015,2026,375,Inlet or inland excursion screen,100.0
+vs_baseline,2015,2026,385,Large apparent offset: requires manual review,1090.0
+vs_baseline,2015,2026,395,Large apparent offset: requires manual review,1650.0
+vs_baseline,2015,2026,405,Large apparent offset: requires manual review,1660.0
+vs_baseline,2015,2026,425,Inlet or inland excursion screen,50.0
+vs_baseline,2015,2026,435,Inlet or inland excursion screen,270.0
+vs_baseline,2015,2026,445,Inlet or inland excursion screen,120.0
+vs_baseline,2015,2026,455,Large apparent offset: requires manual review,1080.0
+vs_baseline,2015,2026,465,Inlet or inland excursion screen,-2150.0
+vs_baseline,2015,2026,475,Inlet or inland excursion screen,-260.0
+vs_baseline,2015,2026,485,Large apparent offset: requires manual review,1210.0
+vs_baseline,2015,2026,495,Inlet or inland excursion screen,1620.0
+vs_baseline,2015,2026,505,Inlet or inland excursion screen,10.0
+vs_baseline,2015,2026,525,Inlet or inland excursion screen,80.0
+vs_baseline,2015,2026,535,Inlet or inland excursion screen,210.0
+vs_baseline,2015,2026,545,Inlet or inland excursion screen,170.0
+vs_baseline,2015,2026,555,Large apparent offset: requires manual review,850.0
+vs_baseline,2015,2026,565,Inlet or inland excursion screen,110.0
+vs_baseline,2015,2026,575,Inlet or inland excursion screen,700.0
+vs_baseline,2015,2026,585,Inlet or inland excursion screen,920.0
+vs_baseline,2015,2026,595,Inlet or inland excursion screen,1010.0
+vs_baseline,2015,2026,605,Inlet or inland excursion screen,1940.0
+vs_baseline,2015,2026,615,Inlet or inland excursion screen,1040.0
+vs_baseline,2015,2026,645,Large apparent offset: requires manual review,520.0
+vs_baseline,2015,2026,665,Inlet or inland excursion screen,570.0
+vs_baseline,2015,2026,675,Inlet or inland excursion screen,730.0
+vs_baseline,2015,2026,685,Large apparent offset: requires manual review,290.0
+vs_baseline,2015,2026,695,Inlet or inland excursion screen,20.0
+vs_baseline,2015,2026,705,Large apparent offset: requires manual review,320.0
+vs_baseline,2015,2026,735,Inlet or inland excursion screen,20.0
+vs_baseline,2015,2026,765,Large apparent offset: requires manual review,230.0
+adjacent_observations,2025,2026,5,Inlet or inland excursion screen,300.0
+adjacent_observations,2025,2026,15,Large apparent offset: requires manual review,3860.0
+adjacent_observations,2025,2026,25,Inlet or inland excursion screen,-40.0
+adjacent_observations,2025,2026,35,Inlet or inland excursion screen,2550.0
+adjacent_observations,2025,2026,45,Inlet or inland excursion screen,-30.0
+adjacent_observations,2025,2026,55,Inlet or inland excursion screen,2370.0
+adjacent_observations,2025,2026,65,Inlet or inland excursion screen,4170.0
+adjacent_observations,2025,2026,75,Inlet or inland excursion screen,2620.0
+adjacent_observations,2025,2026,85,Inlet or inland excursion screen,4160.0
+adjacent_observations,2025,2026,95,Large apparent offset: requires manual review,3700.0
+adjacent_observations,2025,2026,105,Inlet or inland excursion screen,370.0
+adjacent_observations,2025,2026,115,Inlet or inland excursion screen,4120.0
+adjacent_observations,2025,2026,125,Inlet or inland excursion screen,2930.0
+adjacent_observations,2025,2026,135,Inlet or inland excursion screen,50.0
+adjacent_observations,2025,2026,145,Inlet or inland excursion screen,110.0
+adjacent_observations,2025,2026,155,Inlet or inland excursion screen,1960.0
+adjacent_observations,2025,2026,175,Inlet or inland excursion screen,-610.0
+adjacent_observations,2025,2026,185,Inlet or inland excursion screen,4070.0
+adjacent_observations,2025,2026,195,Inlet or inland excursion screen,930.0
+adjacent_observations,2025,2026,205,Inlet or inland excursion screen,-10.0
+adjacent_observations,2025,2026,215,Inlet or inland excursion screen,-720.0
+adjacent_observations,2025,2026,225,Inlet or inland excursion screen,-210.0
+adjacent_observations,2025,2026,235,Inlet or inland excursion screen,-2360.0
+adjacent_observations,2025,2026,245,Inlet or inland excursion screen,400.0
+adjacent_observations,2025,2026,255,Inlet or inland excursion screen,-340.0
+adjacent_observations,2025,2026,265,Inlet or inland excursion screen,-410.0
+adjacent_observations,2025,2026,275,Large apparent offset: requires manual review,3060.0
+adjacent_observations,2025,2026,285,Large apparent offset: requires manual review,3040.0
+adjacent_observations,2025,2026,295,Large apparent offset: requires manual review,1680.0
+adjacent_observations,2025,2026,305,Inlet or inland excursion screen,-270.0
+adjacent_observations,2025,2026,315,Inlet or inland excursion screen,-250.0
+adjacent_observations,2025,2026,325,Inlet or inland excursion screen,560.0
+adjacent_observations,2025,2026,335,Inlet or inland excursion screen,-400.0
+adjacent_observations,2025,2026,345,Large apparent offset: requires manual review,2670.0
+adjacent_observations,2025,2026,355,Inlet or inland excursion screen,-330.0
+adjacent_observations,2025,2026,365,Inlet or inland excursion screen,30.0
+adjacent_observations,2025,2026,375,Inlet or inland excursion screen,430.0
+adjacent_observations,2025,2026,385,Inlet or inland excursion screen,1540.0
+adjacent_observations,2025,2026,395,Inlet or inland excursion screen,2510.0
+adjacent_observations,2025,2026,405,Large apparent offset: requires manual review,1690.0
+adjacent_observations,2025,2026,425,Inlet or inland excursion screen,210.0
+adjacent_observations,2025,2026,435,Inlet or inland excursion screen,110.0
+adjacent_observations,2025,2026,445,Inlet or inland excursion screen,130.0
+adjacent_observations,2025,2026,455,Large apparent offset: requires manual review,1030.0
+adjacent_observations,2025,2026,465,Inlet or inland excursion screen,50.0
+adjacent_observations,2025,2026,475,Inlet or inland excursion screen,-230.0
+adjacent_observations,2025,2026,485,Large apparent offset: requires manual review,1100.0
+adjacent_observations,2025,2026,495,Inlet or inland excursion screen,1510.0
+adjacent_observations,2025,2026,505,Inlet or inland excursion screen,-30.0
+adjacent_observations,2025,2026,515,Large apparent offset: requires manual review,1940.0
+adjacent_observations,2025,2026,525,Inlet or inland excursion screen,300.0
+adjacent_observations,2025,2026,535,Inlet or inland excursion screen,420.0
+adjacent_observations,2025,2026,545,Inlet or inland excursion screen,410.0
+adjacent_observations,2025,2026,555,Inlet or inland excursion screen,1380.0
+adjacent_observations,2025,2026,565,Inlet or inland excursion screen,1020.0
+adjacent_observations,2025,2026,575,Inlet or inland excursion screen,40.0
+adjacent_observations,2025,2026,585,Inlet or inland excursion screen,250.0
+adjacent_observations,2025,2026,595,Inlet or inland excursion screen,990.0
+adjacent_observations,2025,2026,605,Inlet or inland excursion screen,1840.0
+adjacent_observations,2025,2026,615,Large apparent offset: requires manual review,220.0
+adjacent_observations,2025,2026,625,Large apparent offset: requires manual review,470.0
+adjacent_observations,2025,2026,635,Inlet or inland excursion screen,820.0
+adjacent_observations,2025,2026,645,Inlet or inland excursion screen,1760.0
+adjacent_observations,2025,2026,655,Inlet or inland excursion screen,630.0
+adjacent_observations,2025,2026,685,Large apparent offset: requires manual review,-400.0
+adjacent_observations,2025,2026,695,Inlet or inland excursion screen,-160.0
+adjacent_observations,2025,2026,715,Inlet or inland excursion screen,610.0
+adjacent_observations,2025,2026,735,Inlet or inland excursion screen,0.0
+adjacent_observations,2025,2026,765,Inlet or inland excursion screen,380.0
