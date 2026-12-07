@@ -22,6 +22,27 @@
     return ([5,2,1].find(step=>step*base<=max)||1)*base;
   }
   const km=m=>(m>=1000?(m/1000)+' km':m+' m');
+  function coordinateTicks(lo,hi,viewPixels,labelSpacing,project,axis){
+    const span=hi-lo;
+    if(!Number.isFinite(span)||span<=0)return [];
+    const minimum=span/Math.max(2,Math.floor(viewPixels/labelSpacing));
+    const power=10**Math.floor(Math.log10(minimum));
+    const step=power*[1,2,2.5,5,10].find(n=>n*power>=minimum-1e-12);
+    let places=0;
+    while(places<7&&Math.abs(step*10**places-Math.round(step*10**places))>1e-8)places++;
+    const ticks=[], start=Math.ceil(lo/step-1e-9), end=Math.floor(hi/step+1e-9);
+    const edge=axis==='lon'?26:12;
+    for(let i=start;i<=end;i++){
+      const degree=i*step;
+      const where=project(degree);
+      if(where<edge||where>viewPixels-edge)continue;
+      const normalized=axis==='lon'?((degree+180)%360+360)%360-180:degree;
+      const absolute=Math.abs(normalized).toFixed(places);
+      const suffix=Number(absolute)===0?'':(axis==='lon'?(normalized<0?' W':' E'):(normalized<0?' S':' N'));
+      ticks.push({where,label:absolute+'°'+suffix});
+    }
+    return ticks;
+  }
   const dataRaster=/^data:image\/(?:png|jpeg|webp|gif);base64,/i;
 
   function snapshot(){
@@ -105,14 +126,18 @@
       ]:[{color:'#f3fffb',name:'Sampled transect',type:'dot'}]):[]),
       ...(rasters.length?[{color:'#697479',name:'2015 Sentinel-1 VV backdrop',type:'raster'}]:[])
     ];
-    return {size,center,bounds,zoom,year,date,sw,sh,metersPerPixel,paths,dots,rasters,tileImages,legend,missingTiles};
+    const longitude=coordinateTicks(bounds.getWest(),bounds.getEast(),sw,115,
+                                    lng=>at([center.lat,lng])[0],'lon');
+    const latitude=coordinateTicks(bounds.getSouth(),bounds.getNorth(),sh,75,
+                                   lat=>at([lat,center.lng])[1],'lat');
+    return {size,center,bounds,zoom,year,date,sw,sh,metersPerPixel,paths,dots,rasters,tileImages,legend,missingTiles,longitude,latitude};
   }
 
   function render(m){
-    const margin=29, top=116, sidebar=260, gap=20;
-    const w=Math.ceil(margin*2+m.sw+gap+sidebar), sx=margin+m.sw+gap;
+    const margin=103, right=29, top=116, sidebar=260, gap=23;
+    const w=Math.ceil(margin+right+m.sw+gap+sidebar), sx=margin+m.sw+gap;
     const panelH=Math.max(m.sh,356+24*m.legend.length);
-    const h=Math.ceil(top+panelH+88);
+    const h=Math.ceil(top+panelH+109);
     const pickColor='#bd472d';
     const s=[];
     s.push('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'" role="img" aria-labelledby="map-title map-desc">');
@@ -147,6 +172,20 @@
     s.push(text(bx+bar,by-4,km(metric),'text-anchor="end" font-size="10" font-weight="700"'));
     s.push('</g>');
     s.push(rect(margin,top,m.sw,m.sh,'fill="none" stroke="#527278" stroke-width="1.3"'));
+    const frameBottom=top+m.sh, frameRight=margin+m.sw;
+    const tickStyle='stroke="#426469" stroke-width="1"';
+    s.push('<g aria-label="WGS 84 border coordinates" class="coordinate-frame" font-size="12" fill="#285054">');
+    for(const t of m.longitude){
+      const x=margin+t.where;
+      s.push(line(x,top-5,x,top,tickStyle),line(x,frameBottom,x,frameBottom+6,tickStyle));
+      s.push(text(x,frameBottom+22,t.label,'text-anchor="middle" class="longitude-tick"'));
+    }
+    for(const t of m.latitude){
+      const y=top+t.where;
+      s.push(line(margin-6,y,margin,y,tickStyle),line(frameRight,y,frameRight+5,y,tickStyle));
+      s.push(text(margin-10,y+4,t.label,'text-anchor="end" class="latitude-tick"'));
+    }
+    s.push('</g>');
     s.push(text(sx,top+21,'TAIWAN LOCATOR','font-size="14" font-weight="800" letter-spacing="1.3"'));
     const y0=top+32, ih=220;
     const [west,south,east,north]=locator.bounds;
@@ -187,11 +226,11 @@
       s.push(text(sx+34,ly,l.name,'font-size="13"'));ly+=24;
     }
     if(!m.legend.length)s.push(text(sx,ly,'No visible waterline or transects.','font-size="13"'));
-    const foot=top+panelH+23;
+    const foot=top+panelH+44;
     s.push(line(margin,foot-6,w-margin,foot-6,'stroke="#bdccca"'));
     s.push(text(margin,foot+12,'Sources: Copernicus Sentinel-1 / Microsoft Planetary Computer RTC; Natural Earth locator'+
                 (m.tileImages.length?'; © OpenStreetMap contributors.':'.'),'font-size="12" fill="#466064"'));
-    s.push(text(margin,foot+31,'Web Mercator (EPSG:3857)  •  Scale at map center  •  Zoom '+m.zoom+
+    s.push(text(margin,foot+31,'Web Mercator (EPSG:3857)  •  WGS 84 border coordinates  •  Scale at map center  •  Zoom '+m.zoom+
                 '  •  Center '+m.center.lat.toFixed(4)+'°, '+m.center.lng.toFixed(4)+'°','font-size="12" fill="#466064"'));
     s.push(text(margin,foot+49,m.missingTiles?'SAR waterlines are not tide-corrected. Some basemap tiles were unavailable.':'SAR waterlines are not tide-corrected; transect labels are provisional.','font-size="12" fill="#466064"'));
     s.push('</g></svg>');
