@@ -1,10 +1,11 @@
-#transect-history{position:fixed;right:16px;top:58px;z-index:1101;width:min(365px,calc(100vw - 32px));max-height:65vh;overflow:auto;background:#fcfefe;color:#112c33;border:1px solid #cfe2e5;border-radius:14px;padding:13px 14px;box-shadow:0 5px 20px #00252a30;font:13px/1.36 system-ui,sans-serif}
+#transect-history{position:fixed;right:16px;top:92px;z-index:1101;width:min(365px,calc(100vw - 32px));max-height:65vh;overflow:auto;background:#fcfefe;color:#112c33;border:1px solid #cfe2e5;border-radius:14px;padding:13px 14px;box-shadow:0 5px 20px #00252a30;font:13px/1.36 system-ui,sans-serif}
 #transect-history header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
 #transect-history h2{margin:2px 0 8px;font-size:18px;line-height:1.2;color:#054e5a}
 #transect-history label{display:block;margin:1px 0 3px;font-weight:700}
 #transect-history select{width:100%;border:1px solid #a3c4c8;background:white;color:#123e43;padding:5px 7px;border-radius:5px}
 #th-close{border:1px solid #a3c4c8;border-radius:6px;background:#eaf6f5;color:#065562;font-size:18px;line-height:1.1;padding:1px 8px;cursor:pointer}
 #th-meta{margin:7px 0;color:#435b61}
+#th-pick-status{margin:7px 0;padding:5px 8px;background:#fff5e8;color:#68421d;border-radius:6px}
 .th-kicker{color:#3a686d;letter-spacing:.10em;font-size:10px;font-weight:750}
 .th-foot{display:flex;gap:8px 14px;flex-wrap:wrap;font-size:11px;color:#385158}
 .th-note{font-size:11px;color:#43575d;margin:7px 0 0}
@@ -16,7 +17,34 @@
 .th-dot{fill:#0b716c;stroke:#f9fffc;stroke-width:.8}.th-highlight-dot{fill:#b34625;stroke:#fcffff;stroke-width:.8}
 #th-table{margin-top:8px}#th-table summary{cursor:pointer}
 #th-rows{max-height:170px;overflow:auto}#th-rows table{width:100%;border-collapse:collapse;font-size:11px}#th-rows th,#th-rows td{text-align:left;padding:3px 5px;border-bottom:1px solid #e1ebeb}
-@media(max-width:670px){
-  #transect-history{right:10px;top:55px;width:min(295px,calc(100vw - 54px));max-height:40vh;padding:9px 11px}
-  #transect-history h2{font-size:15px}
+/* Desktop keeps separate map-side controls; small screens use a dock below the map. */
+.cg-dock{display:contents}
+.cg-mobile-views,.cg-mobile-layers{display:none}
+
+@media (max-width:700px), (max-width:950px) and (max-height:530px){
+  body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
+  body > .folium-map{order:-1;flex:1 1 auto;height:auto!important;min-height:0;min-width:0}
+  .leaflet-top.leaflet-right .leaflet-control-layers{display:none}
+  .cg-mobile-layers{display:block;text-align:right;font:600 14px/1.3 system-ui,sans-serif;color:#054e5a}
+  .cg-mobile-layers summary,.cg-mobile-layer-options{background:#fcfefe;border:1px solid #a3c4c8;border-radius:7px;
+    box-shadow:0 2px 7px #00252a22}
+  .cg-mobile-layers summary{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 11px;
+    cursor:pointer;list-style:none}
+  .cg-mobile-layers summary::-webkit-details-marker{display:none}
+  .cg-mobile-layers summary::after{content:"▾"}
+  .cg-mobile-layers[open] summary::after{content:"▴"}
+  .cg-mobile-layer-options{margin-top:4px;padding:0 8px;text-align:left;color:#112c33}
+  .cg-mobile-layer-options label{display:flex;align-items:center;gap:7px;min-height:44px;cursor:pointer;white-space:nowrap}
+  .cg-dock{display:flex;flex-direction:column;flex:0 0 clamp(145px,44vh,390px);flex-basis:clamp(145px,44dvh,390px);
+    min-height:0;min-width:0;background:#fcfefe;border-top:1px solid #cfe2e5}
+  .cg-mobile-views{display:flex;flex:none;gap:6px;padding:5px 8px;border-bottom:1px solid #e2eceb;background:#f1f8f7}
+  .cg-mobile-views button{flex:1;min-height:44px;font:700 14px/1.2 system-ui,sans-serif;
+    color:#054e5a;background:transparent;border:1px solid transparent;border-radius:7px}
+  .cg-mobile-views button[aria-pressed="true"]{background:#fff;border-color:#a3c4c8}
+  .cg-dock #cg-panel,.cg-dock #transect-history{position:static;flex:1 1 auto;min-height:0;
+    width:auto;max-height:none;border:0;border-radius:0;box-shadow:none;margin:0;padding:9px 12px 12px;overflow:auto}
+  .cg-dock[data-cg-view="timeline"] #transect-history,.cg-dock[data-cg-view="history"] #cg-panel{display:none}
+  #cg-panel h1,#transect-history h2{font-size:17px}
+  #th-close{display:none}
+  #th-chart svg{max-height:195px}
 }

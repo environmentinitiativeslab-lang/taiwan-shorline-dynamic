@@ -16,7 +16,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
 
             <meta name="viewport" content="width=device-width,
-                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+                initial-scale=1.0" />
             <style>
                 #map_1caa7166a828810cae0aea72a54b4aa1 {
                     position: relative;
@@ -639,7 +639,7 @@
                         }
                     </style>
 
-<link rel="stylesheet" href="transect-history.css">
+<link rel="stylesheet" href="transect-history.css?v=2">
 </head>
 <body>
 
@@ -652,6 +652,11 @@
     .cg-btn{border:1px solid #a3c4c8;border-radius:4px;background:#f5faf9;color:#065562;padding:4px 9px;cursor:pointer}
     @media(max-width:660px){ #cg-panel{font-size:12px;padding:10px;max-height:42vh}}
     </style>
+    <div class="cg-dock" data-cg-view="timeline">
+    <nav class="cg-mobile-views" aria-label="Map panels">
+      <button type="button" id="cg-show-timeline" aria-controls="cg-panel" aria-pressed="true">Timeline</button>
+      <button type="button" id="cg-show-history" aria-controls="transect-history" aria-pressed="false">Point history</button>
+    </nav>
     <section id="cg-panel" aria-label="Annual shoreline controls">
     <h1>Taiwan Shorline Dynamic</h1><p style="font-weight:600">Cigu, Tainan · Annual observations, 2015–2026</p><p>Sentinel-1A · VV/VH · descending orbit 105</p>
     <label for="cg-year">Selected year <strong id="cg-selected"></strong></label>
@@ -666,6 +671,7 @@
     </details>
     <small>Instantaneous SAR waterline. Tide and positional uncertainty have not been validated. No ICEYE scene in this prototype.</small><p><a href="shorelines.geojson">Waterlines</a> · <a href="transects.csv">Transects</a> · <a href="transect_qc.csv">Screened crossings</a> · <a href="https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc">Data source</a></p>
     </section>
+    </div>
 
             <div class="folium-map" id="map_1caa7166a828810cae0aea72a54b4aa1" ></div>
 
@@ -2391,8 +2397,38 @@
 }
             ).addTo(map_1caa7166a828810cae0aea72a54b4aa1);
 
+    // Mobile gets a tap-friendly layer menu rather than Leaflet's hover menu.
+    const cgMobileLayers = L.control({position:'topright'});
+    cgMobileLayers.onAdd = function(map){
+      const control = L.DomUtil.create('details','cg-mobile-layers');
+      L.DomEvent.disableClickPropagation(control);
+      L.DomEvent.disableScrollPropagation(control);
+      const title = document.createElement('summary');
+      title.textContent='Layers';
+      control.append(title);
+      const list = document.createElement('div');
+      list.className='cg-mobile-layer-options';
+      for(const [name,layer] of Object.entries(layer_control_48a9458bf611814591903dc78dff8f61_layers.overlays)){
+        const label = document.createElement('label');
+        const input = document.createElement('input');
+        input.type='checkbox';
+        input.checked=map.hasLayer(layer);
+        input.addEventListener('change',()=>{
+          if(input.checked)map.addLayer(layer);else map.removeLayer(layer);
+        });
+        map.on('layeradd layerremove', event=>{
+          if(event.layer===layer)input.checked=map.hasLayer(layer);
+        });
+        label.append(input,document.createTextNode(name));
+        list.append(label);
+      }
+      control.append(list);
+      map.on('click',()=>{control.open=false});
+      return control;
+    };
+    cgMobileLayers.addTo(map_1caa7166a828810cae0aea72a54b4aa1);
 
 </script>
 <script src="transect-history-data.js"></script>
-<script src="transect-history.js" data-map="map_1caa7166a828810cae0aea72a54b4aa1"></script>
+<script src="transect-history.js?v=2" data-map="map_1caa7166a828810cae0aea72a54b4aa1"></script>
 </html>

@@ -11,9 +11,35 @@
   let active=null, selection, el;
   const root=document.createElement('section');
   root.setAttribute('id','transect-history');
-  root.innerHTML='<header><div><span class="th-kicker">CIGU · POINT HISTORY</span><h2 id="th-title">Shoreline change by location</h2></div><button id="th-close" type="button" aria-label="Collapse location history">−</button></header><div class="th-content" id="th-content"><label for="th-select">Transect</label><select id="th-select"><option value="">Click a coastal point or choose a transect</option></select><p id="th-meta" role="status">Select a point near the coastline.</p><div id="th-chart"></div><div class="th-foot"><span>+ seaward · − landward</span><span>Relative to the 2015 waterline</span></div><details id="th-table"><summary>View values and missing years</summary><div id="th-rows"></div></details><p class="th-note">Instantaneous SAR waterline. Changes are provisional; tides and positional accuracy have not been validated.</p></div>';
-  document.body.append(root);
-  el=Object.fromEntries(['title','close','content','meta','chart','table','rows','select'].map(k=>[k,root.querySelector('#th-'+k)]));
+  root.innerHTML='<header><div><span class="th-kicker">CIGU · POINT HISTORY</span><h2 id="th-title">Shoreline change by location</h2></div><button id="th-close" type="button" aria-label="Collapse location history">−</button></header><div class="th-content" id="th-content"><label for="th-select">Transect</label><select id="th-select"><option value="">Click a coastal point or choose a transect</option></select><p id="th-meta">Select a point near the coastline.</p><p id="th-pick-status" role="status" hidden></p><div id="th-chart"></div><div class="th-foot"><span>+ seaward · − landward</span><span>Relative to the 2015 waterline</span></div><details id="th-table"><summary>View values and missing years</summary><div id="th-rows"></div></details><p class="th-note">Instantaneous SAR waterline. Changes are provisional; tides and positional accuracy have not been validated.</p></div>';
+  const dock=document.querySelector('.cg-dock');
+  (dock || document.body).append(root);
+  const compact=matchMedia('(max-width:700px), (max-width:950px) and (max-height:530px)');
+  const timelineButton=document.getElementById('cg-show-timeline');
+  const historyButton=document.getElementById('cg-show-history');
+  function showMobileView(view){
+    if(!dock || !timelineButton || !historyButton)return;
+    dock.dataset.cgView=view;
+    timelineButton.setAttribute('aria-pressed',String(view==='timeline'));
+    historyButton.setAttribute('aria-pressed',String(view==='history'));
+  }
+  function openHistory(){
+    el.content.hidden=false;
+    el.close.textContent='−';
+    el.close.setAttribute('aria-expanded','true');
+    if(compact.matches)showMobileView('history');
+  }
+  timelineButton?.addEventListener('click',()=>showMobileView('timeline'));
+  historyButton?.addEventListener('click',openHistory);
+  compact.addEventListener('change',()=>{
+    if(compact.matches && dock?.dataset.cgView==='history')openHistory();
+  });
+  if(window.ResizeObserver){
+    new ResizeObserver(()=>{
+      map.invalidateSize({pan:false});
+    }).observe(map.getContainer());
+  }
+  el=Object.fromEntries(['title','close','content','meta','pick-status','chart','table','rows','select'].map(k=>[k,root.querySelector('#th-'+k)]));
   const label=(x)=>'T'+String(x).padStart(3,'0');
   for(const [id,p] of entries){
     const opt=document.createElement('option');opt.value=id;opt.textContent=label(id)+' · '+p.lat.toFixed(4)+'° N';
@@ -80,6 +106,7 @@
   function selectPoint(id,fromDropdown=false,distance){
     const p=D.transects[id]; if(!p)return;
     active=id;el.select.value=id;
+    el['pick-status'].hidden=true;el['pick-status'].textContent='';
     el.title.textContent='Transect '+label(id);
     const n=years.filter(y=>p.years[y].value!==null).length;
     el.meta.textContent=p.lat.toFixed(5)+'° N, '+p.lon.toFixed(5)+'° E · '+n+' / '+years.filter(y=>D.dates[y]).length+' dates including baseline'+(Number.isFinite(distance)&&distance>20?' · '+Math.round(distance)+' m from click':'');
@@ -87,22 +114,24 @@
     selection=L.circleMarker([p.lat,p.lon],{radius:8,weight:2.5,color:'#ffffff',fillColor:'#b34625',fillOpacity:1,bubblingMouseEvents:false}).addTo(map);
     selection.on('click',e=>{if(e.originalEvent)L.DomEvent.stopPropagation(e.originalEvent);selectPoint(id);});
     if(fromDropdown)map.panTo([p.lat,p.lon],{animate:false});
-    el.content.hidden=false;el.close.textContent='−';el.close.setAttribute('aria-expanded','true');
+    openHistory();
     makeChart(p);makeTable(p);
   }
   function closest(latlng) {
     let best=Infinity,id;
     for(const [k,p] of entries){ const d=map.distance(latlng,[p.lat,p.lon]);if(d<best){id=k;best=d;} }
     if(!id || best>D.maxDistanceM) {
-      el.content.hidden=false;el.close.textContent='−';el.close.setAttribute('aria-expanded','true');
-      el.meta.textContent='No sampled transect within '+D.maxDistanceM+' m. Click closer to a coastal point.';return;
+      openHistory();
+      const status=el['pick-status'];
+      status.textContent='No transect within '+D.maxDistanceM+' m of that point. '+(active?'Still showing '+label(active)+'.':'Tap closer to the coastline.');
+      status.hidden=false;
+      return;
     }
     selectPoint(id,false,best);
   }
   map.on('click',e=>closest(e.latlng));
   el.select.addEventListener('change',()=>{if(el.select.value)selectPoint(el.select.value,true)});
   el.close.setAttribute('aria-controls','th-content');
-  if(matchMedia('(max-width:670px)').matches){el.content.hidden=true;el.close.textContent='+';}
   el.close.setAttribute('aria-expanded',String(!el.content.hidden));
   el.close.addEventListener('click',()=>{el.content.hidden=!el.content.hidden;el.close.textContent=el.content.hidden?'+':'−';el.close.setAttribute('aria-expanded',String(!el.content.hidden))});
   document.getElementById('cg-year')?.addEventListener('input',()=>{if(active)makeChart(D.transects[active])});
