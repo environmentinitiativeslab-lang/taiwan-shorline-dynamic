@@ -22,10 +22,15 @@ h1,h2{color:#054e5a;line-height:1.2}a{color:#075a70}li{margin:.4rem 0}
 <p>The IOC data are provided as received. No raw gauge time series is redistributed here. These three windows do not establish model accuracy for the other nine years or for the beach.</p>
 <h2>What is not corrected</h2>
 <p>The map and location charts preserve the observed SAR waterlines and existing quality screening. EOT20 does not measure surge, wave runup or water levels inside the lagoon. A horizontal shoreline correction would also need reliable local beach slopes and a check against independent shoreline measurements. The map does not classify erosion or accretion from these observations alone.</p>
+<h2 id="screen">Provisional erosion and accretion screening</h2>
+<p>Compared only retained, baseline-relative SAR offsets with modeled offshore tide within ±0.20 m of the 2015 acquisition. The eligible later years were 2017, 2018, 2020 and 2024. Not all transects have usable waterlines on all eligible dates. 2024 has a Jiangjun gauge check; the other comparable years are model-only.</p>
+<p>A retreat or advance candidate needs at least two same-direction offsets of 40 m or more, at least three calendar years apart, and no comparable offset of 40 m or more in the opposite direction. All other transects are uncertain, not stable. 40 m is a screening choice (four cells of the 10 m analysis grid), not a validated accuracy limit. The <a href="waterline_screen.csv">transect CSV</a> also shows sensitivity to 30 m and 50 m cutoffs.</p>
+<p>These are screening labels for the sampled locations, not estimates of coastline length or erosion area. Similar predicted tides do not eliminate wave runup, surge, foreshore slope effects, SAR extraction errors or co-registration uncertainty. No shorelines were tide-corrected. Field validation and preferably locally measured beach slopes are still needed.</p>
 <h2>Sources and reproduction</h2>
 <ul>
 <li><a href="https://doi.org/10.17882/79489">Hart-Davis et al. (2021), EOT20 data</a>; <a href="https://doi.org/10.5194/essd-13-3869-2021">model paper</a>; <a href="https://github.com/chadagreene/Tide-Model-Driver/blob/main/doc/tide_model_data.md">TMD3 NetCDF conversion</a>.</li>
 <li><a href="https://www.ioc-sealevelmonitoring.org/station.php?code=tjia">Jiangjun, CWA/IOC Sea Level Station Monitoring Facility</a>, accessed 7 December 2026, <a href="https://doi.org/10.14284/482">DOI 10.14284/482</a>; <a href="https://www.ioc-sealevelmonitoring.org/disclaimer.php">data policy and caveats</a>.</li>
+<li><a href="https://doi.org/10.1029/2020GL088365">Vos et al. (2020), beach slopes and satellite-derived shorelines</a>.</li>
 <li><a href="annual_scene_inventory.csv">Sentinel-1 RTC acquisition inventory</a> · <a href="https://github.com/environmentinitiativeslab-lang/taiwan-shorline-dynamic/blob/main/tide_context.py">Python reproduction script</a>.</li>
 </ul>
 </body>

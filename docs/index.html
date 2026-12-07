@@ -639,7 +639,7 @@
                         }
                     </style>
 
-<link rel="stylesheet" href="transect-history.css?v=3">
+<link rel="stylesheet" href="transect-history.css?v=4">
 </head>
 <body>
 
@@ -666,6 +666,13 @@
     <div id="cg-waterline-legend" aria-label="Waterline map legend"></div>
     <label><input id="cg-base" type="checkbox" checked> Show 2015 baseline</label> &nbsp;
     <label><input id="cg-shift" type="checkbox"> Show shift transects</label><p id="cg-history-hint">Tap near the coastline to see a location history.</p>
+    <details id="cg-screen-details"><summary>Provisional erosion and accretion</summary>
+      <p id="cg-screen-summary"></p>
+      <label><input id="cg-screen-colors" type="checkbox"> Color transect points by result</label>
+      <div id="cg-screen-key" aria-label="Screening legend"><span class="cg-erosion">Erosion candidate</span><span class="cg-accretion">Accretion candidate</span><span class="cg-uncertain">Uncertain</span></div>
+      <p>Similar modeled tide levels were compared with 2015. A candidate is not confirmed erosion or accretion.</p>
+      <p><a href="waterline_screen.csv">Download transect judgements</a> · <a href="tide_methods.html#screen">Screening rule</a></p>
+    </details>
     <details id="cg-tide-details"><summary>Acquisition tide and gauge check</summary>
       <p id="cg-tide-current" role="status"></p>
       <p>EOT20 predicts the tide offshore, not the water level at the beach. The plotted waterline shifts are not tide-corrected.</p>
@@ -2453,6 +2460,7 @@
 </script>
 <script src="tide-context-data.js?v=1"></script>
 <script src="tide-context.js?v=1"></script>
+<script src="waterline-screen-data.js?v=1"></script>
 <script src="transect-history-data.js"></script>
-<script src="transect-history.js?v=3" data-map="map_1caa7166a828810cae0aea72a54b4aa1"></script>
+<script src="transect-history.js?v=4" data-map="map_1caa7166a828810cae0aea72a54b4aa1"></script>
 </html>

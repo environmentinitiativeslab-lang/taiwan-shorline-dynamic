@@ -2,6 +2,7 @@
   'use strict';
   const mapName=document.currentScript?.dataset.map;
   const D=window.CIGU_HISTORY;
+  const screen=window.CIGU_SCREEN;
   const map=mapName && window[mapName];
   if(!D || !map || !window.L) return;
   const years=D.years;
@@ -11,7 +12,7 @@
   let active=null, selection, el;
   const root=document.createElement('section');
   root.setAttribute('id','transect-history');
-  root.innerHTML='<header><div><span class="th-kicker">CIGU · POINT HISTORY</span><h2 id="th-title">Shoreline change by location</h2></div><button id="th-close" type="button" aria-label="Collapse location history">−</button></header><div class="th-content" id="th-content"><label for="th-select">Transect</label><select id="th-select"><option value="">Click a coastal point or choose a transect</option></select><p id="th-meta">Select a point near the coastline.</p><p id="th-pick-status" role="status" hidden></p><div id="th-chart"></div><div class="th-foot"><span>+ seaward · − landward</span><span>Relative to the 2015 waterline</span></div><details id="th-table"><summary>View values and missing years</summary><div id="th-rows"></div></details><p class="th-note">Instantaneous SAR waterline. Offsets are not tide-corrected. See the Timeline for acquisition tide estimates.</p></div>';
+  root.innerHTML='<header><div><span class="th-kicker">CIGU · POINT HISTORY</span><h2 id="th-title">Shoreline change by location</h2></div><button id="th-close" type="button" aria-label="Collapse location history">−</button></header><div class="th-content" id="th-content"><label for="th-select">Transect</label><select id="th-select"><option value="">Click a coastal point or choose a transect</option></select><p id="th-meta">Select a point near the coastline.</p><p id="th-pick-status" role="status" hidden></p><div id="th-screen" hidden><strong id="th-screen-label"></strong><details><summary>Why this result?</summary><p id="th-screen-reason"></p><p><a href="tide_methods.html#screen">Screening rule</a></p></details></div><div id="th-chart"></div><div class="th-foot"><span>+ seaward · − landward</span><span>Relative to the 2015 waterline</span></div><details id="th-table"><summary>View values and missing years</summary><div id="th-rows"></div></details><p class="th-note">Instantaneous SAR waterline. Offsets are not tide-corrected. See the Timeline for acquisition tide estimates.</p></div>';
   const dock=document.querySelector('.cg-dock');
   (dock || document.body).append(root);
   const compact=matchMedia('(max-width:700px), (max-width:950px) and (max-height:530px)');
@@ -41,12 +42,32 @@
   }
   el=Object.fromEntries(['title','close','content','meta','pick-status','chart','table','rows','select'].map(k=>[k,root.querySelector('#th-'+k)]));
   const label=(x)=>'T'+String(x).padStart(3,'0');
-  for(const [id,p] of entries){
-    const opt=document.createElement('option');opt.value=id;opt.textContent=label(id)+' · '+p.lat.toFixed(4)+'° N';
-    el.select.append(opt);
-    L.circleMarker([p.lat,p.lon],options).addTo(pins).bindTooltip(label(id))
-      .on('click',e=>{if(e.originalEvent)L.DomEvent.stopPropagation(e.originalEvent);selectPoint(id);});
+  const screenColors={erosion:'#9c3828',accretion:'#087259',uncertain:'#4f6674'};
+  const screenToggle=document.getElementById('cg-screen-colors');
+  const screenLegend=document.getElementById('cg-screen-summary');
+  if(screen&&screenLegend){
+    const n=screen.counts;
+    screenLegend.textContent=n.erosion+' erosion candidates, '+n.accretion+' accretion candidates, '+n.uncertain+' uncertain transects.';
   }
+  const markers=new Map();
+  for(const [id,p] of entries){
+    const result=screen?.transects[id];
+    const opt=document.createElement('option');opt.value=id;
+    opt.textContent=label(id)+(result?' · '+result.label:' · '+p.lat.toFixed(4)+'° N');
+    el.select.append(opt);
+    const marker=L.circleMarker([p.lat,p.lon],options).addTo(pins)
+      .bindTooltip(label(id)+(result?' · '+result.label:''))
+      .on('click',e=>{if(e.originalEvent)L.DomEvent.stopPropagation(e.originalEvent);selectPoint(id);});
+    markers.set(id,marker);
+  }
+  screenToggle?.addEventListener('input',()=>{
+    for(const [id,marker] of markers){
+      const fill=screenColors[screen?.transects[id]?.key]||options.fillColor;
+      marker.setStyle({fillColor:screenToggle.checked?fill:options.fillColor,
+        color:screenToggle.checked?'#fff':options.color, fillOpacity:screenToggle.checked?1:options.fillOpacity});
+      marker.setRadius(screenToggle.checked?5:options.radius);
+    }
+  });
   const svgns='http://www.w3.org/2000/svg';
   function svg(tag,attrs,parent,content){
     const n=document.createElementNS(svgns,tag);
@@ -108,6 +129,18 @@
     active=id;el.select.value=id;
     el['pick-status'].hidden=true;el['pick-status'].textContent='';
     el.title.textContent='Transect '+label(id);
+    const card=document.getElementById('th-screen');
+    const result=screen?.transects[id];
+    card.hidden=!result;
+    if(result){
+      const title=document.getElementById('th-screen-label');
+      title.className='cg-'+result.key;
+      title.textContent=result.label+' · provisional';
+      const observations=Object.entries(result.matched).map(([y,v])=>y+': '+fmt(v)).join('; ');
+      document.getElementById('th-screen-reason').textContent=
+        result.reason+' Comparable offsets: '+(observations||'none')+'.'+
+        (result.thresholdSensitive?' This result changes if the minimum shift is set to 30 m or 50 m.':'');
+    }
     const n=years.filter(y=>p.years[y].value!==null).length;
     el.meta.textContent=p.lat.toFixed(5)+'° N, '+p.lon.toFixed(5)+'° E · '+n+' / '+years.filter(y=>D.dates[y]).length+' dates including baseline'+(Number.isFinite(distance)&&distance>20?' · '+Math.round(distance)+' m from click':'');
     if(selection)map.removeLayer(selection);

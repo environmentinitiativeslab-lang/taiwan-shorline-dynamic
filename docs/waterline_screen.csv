@@ -1,0 +1,61 @@
+transect,longitude,latitude,class,reason,comparable_observations,large_shift_years,class_at_30m,class_at_50m
+T005,120.0701917,23.1698476,Accretion candidate,Repeated seaward shifts at similar modeled tides.,2017: +70 m; 2018: +40 m; 2020: +60 m; 2024: +50 m,2017; 2018; 2020; 2024,Accretion candidate,Accretion candidate
+T015,120.0697097,23.1689418,Uncertain,No repeated same-direction shift large and persistent enough.,2017: +10 m; 2018: +130 m; 2020: +10 m; 2024: +0 m,2018,Uncertain,Uncertain
+T025,120.0697159,23.1680388,Uncertain,No repeated same-direction shift large and persistent enough.,2017: +20 m; 2018: +50 m; 2020: +10 m; 2024: +10 m,2018,Uncertain,Uncertain
+T035,120.0431596,23.1669768,Uncertain,Too few comparable observations.,,,Uncertain,Uncertain
+T045,120.0694354,23.1662312,Uncertain,No repeated same-direction shift large and persistent enough.,2017: -20 m; 2020: +10 m; 2024: -10 m,,Uncertain,Uncertain
+T055,120.0691487,23.1653266,Uncertain,No repeated same-direction shift large and persistent enough.,2020: +0 m; 2024: -40 m,2024,Uncertain,Uncertain
+T065,120.0690573,23.1644231,Uncertain,Comparable observations show large shifts in both directions.,2017: -60 m; 2018: +50 m; 2020: +10 m,2017; 2018,Uncertain,Uncertain
+T075,120.0413298,23.1633538,Uncertain,Too few comparable observations.,,,Uncertain,Uncertain
+T095,120.0684901,23.1617108,Uncertain,No repeated same-direction shift large and persistent enough.,2017: -10 m; 2018: +0 m; 2020: -10 m; 2024: -170 m,2024,Uncertain,Uncertain
+T105,120.068301,23.1608067,Uncertain,No repeated same-direction shift large and persistent enough.,2017: -30 m; 2018: +10 m; 2020: +0 m; 2024: -170 m,2024,Erosion candidate,Uncertain
+T115,120.0683073,23.1599038,Erosion candidate,Repeated landward shifts at similar modeled tides.,2017: -100 m; 2020: -100 m,2017; 2020,Erosion candidate,Erosion candidate
+T125,120.0685088,23.159002,Erosion candidate,Repeated landward shifts at similar modeled tides.,2017: -40 m; 2020: -30 m; 2024: -80 m,2017; 2024,Erosion candidate,Uncertain
+T135,120.0682221,23.1580973,Uncertain,Comparable observations show large shifts in both directions.,2018: +70 m; 2020: -20 m; 2024: -80 m,2018; 2024,Uncertain,Uncertain
+T145,120.0681307,23.1571938,Uncertain,No repeated same-direction shift large and persistent enough.,2017: -30 m; 2018: +90 m; 2020: -10 m,2018,Uncertain,Uncertain
+T155,120.0406,23.1561256,Uncertain,Too few comparable observations.,,,Uncertain,Uncertain
+T165,120.0675573,23.1553845,Uncertain,No repeated same-direction shift large and persistent enough.,2017: -20 m; 2018: +30 m; 2020: +30 m,,Uncertain,Uncertain
+T175,120.0680518,23.1544844,Accretion candidate,Repeated seaward shifts at similar modeled tides.,2017: +60 m; 2018: +80 m; 2020: +50 m,2017; 2018; 2020,Accretion candidate,Accretion candidate
+T185,120.0675698,23.1535786,Uncertain,No repeated same-direction shift large and persistent enough.,2017: +20 m; 2018: +50 m; 2020: +30 m,2018,Uncertain,Uncertain
+T195,120.0665019,23.1526693,Uncertain,No repeated same-direction shift large and persistent enough.,2017: -10 m; 2020: -40 m,2020,Uncertain,Uncertain
+T215,120.0382951,23.1506937,Uncertain,Too few comparable observations.,,,Uncertain,Uncertain
+T225,120.0660325,23.1499576,Uncertain,Comparable observations show large shifts in both directions.,2018: +110 m; 2020: +30 m; 2024: -110 m,2018; 2024,Uncertain,Uncertain
+T245,120.0649709,23.1481454,Uncertain,No repeated same-direction shift large and persistent enough.,2018: +110 m; 2020: +0 m,2018,Uncertain,Uncertain
+T275,120.0626463,23.1454226,Uncertain,No repeated same-direction shift large and persistent enough.,2018: -100 m; 2020: -70 m,2018; 2020,Uncertain,Uncertain
+T285,120.0627502,23.1445203,Uncertain,Comparable observations show large shifts in both directions.,2017: -60 m; 2018: +90 m; 2020: -50 m; 2024: -90 m,2017; 2018; 2020; 2024,Uncertain,Uncertain
+T295,120.0624636,23.1436156,Uncertain,Comparable observations show large shifts in both directions.,2017: -60 m; 2018: +40 m; 2020: +20 m; 2024: -50 m,2017; 2018; 2024,Uncertain,Erosion candidate
+T315,120.0612069,23.1418022,Erosion candidate,Repeated landward shifts at similar modeled tides.,2017: -160 m; 2020: +0 m; 2024: -160 m,2017; 2024,Erosion candidate,Erosion candidate
+T325,120.0609202,23.1408975,Uncertain,No repeated same-direction shift large and persistent enough.,2018: +50 m; 2020: +40 m,2018; 2020,Uncertain,Uncertain
+T335,120.0604383,23.1399917,Uncertain,No repeated same-direction shift large and persistent enough.,2018: +80 m; 2020: +40 m,2018; 2020,Uncertain,Uncertain
+T355,120.0591817,23.1381782,Uncertain,No repeated same-direction shift large and persistent enough.,2018: +60 m; 2020: +30 m; 2024: +20 m,2018,Uncertain,Uncertain
+T365,120.0579187,23.1372677,Erosion candidate,Repeated landward shifts at similar modeled tides.,2017: -40 m; 2018: -30 m; 2020: -50 m; 2024: -40 m,2017; 2020; 2024,Erosion candidate,Uncertain
+T385,120.0562716,23.1354519,Erosion candidate,Repeated landward shifts at similar modeled tides.,2017: -90 m; 2020: -80 m; 2024: -120 m,2017; 2020; 2024,Erosion candidate,Erosion candidate
+T395,120.0560826,23.1345478,Erosion candidate,Repeated landward shifts at similar modeled tides.,2017: -60 m; 2018: +30 m; 2020: -60 m; 2024: -80 m,2017; 2020; 2024,Uncertain,Erosion candidate
+T405,120.0556008,23.1336419,Uncertain,Comparable observations show large shifts in both directions.,2017: -40 m; 2018: +40 m; 2020: -60 m,2017; 2018; 2020,Uncertain,Uncertain
+T415,120.0546308,23.1327332,Erosion candidate,Repeated landward shifts at similar modeled tides.,2017: -120 m; 2018: -30 m; 2020: -100 m; 2024: -140 m,2017; 2020; 2024,Erosion candidate,Erosion candidate
+T425,120.0542466,23.1318279,Erosion candidate,Repeated landward shifts at similar modeled tides.,2017: -90 m; 2018: +0 m; 2020: -80 m; 2024: -110 m,2017; 2020; 2024,Erosion candidate,Erosion candidate
+T445,120.0534782,23.1300173,Uncertain,Comparable observations show large shifts in both directions.,2017: -50 m; 2018: +50 m; 2020: -60 m; 2024: -90 m,2017; 2018; 2020; 2024,Uncertain,Uncertain
+T455,120.0528988,23.1291109,Uncertain,Comparable observations show large shifts in both directions.,2017: -50 m; 2018: +70 m; 2020: -30 m,2017; 2018,Uncertain,Uncertain
+T465,120.0304507,23.1280715,Uncertain,Too few comparable observations.,,,Uncertain,Uncertain
+T475,120.0507636,23.1272921,Erosion candidate,Repeated landward shifts at similar modeled tides.,2017: -140 m; 2020: -110 m; 2024: -130 m,2017; 2020; 2024,Erosion candidate,Erosion candidate
+T485,120.0502819,23.1263862,Erosion candidate,Repeated landward shifts at similar modeled tides.,2017: -120 m; 2018: -60 m; 2020: -110 m; 2024: -110 m,2017; 2018; 2020; 2024,Erosion candidate,Erosion candidate
+T505,120.0485373,23.1245697,Erosion candidate,Repeated landward shifts at similar modeled tides.,2018: -100 m; 2020: -150 m; 2024: -200 m,2018; 2020; 2024,Erosion candidate,Erosion candidate
+T515,120.0304831,23.1235568,Uncertain,Too few comparable observations.,,,Uncertain,Uncertain
+T525,120.0479643,23.1227603,Uncertain,Comparable observations show large shifts in both directions.,2018: +50 m; 2020: -90 m; 2024: -140 m,2018; 2020; 2024,Uncertain,Uncertain
+T545,120.0468056,23.1209474,Uncertain,Too few comparable observations.,2018: +120 m,2018,Uncertain,Uncertain
+T555,120.046031,23.1200397,Uncertain,Too few comparable observations.,,,Uncertain,Uncertain
+T565,120.0444754,23.1191274,Uncertain,Too few comparable observations.,,,Uncertain,Uncertain
+T625,120.0383638,23.1136724,Uncertain,Too few comparable observations.,,,Uncertain,Uncertain
+T635,120.0388584,23.1127724,Uncertain,Too few comparable observations.,2018: +0 m,,Uncertain,Uncertain
+T645,120.0358387,23.111851,Uncertain,No repeated same-direction shift large and persistent enough.,2017: +0 m; 2018: -30 m,,Uncertain,Uncertain
+T655,120.0351618,23.1109439,Uncertain,No repeated same-direction shift large and persistent enough.,2017: +0 m; 2018: -50 m,2018,Uncertain,Uncertain
+T685,120.036743,23.1082447,Uncertain,Too few comparable observations.,2020: +40 m,2020,Uncertain,Uncertain
+T695,120.036359,23.1073394,Uncertain,No repeated same-direction shift large and persistent enough.,2018: +20 m; 2020: +40 m,2020,Uncertain,Uncertain
+T705,120.035975,23.106434,Uncertain,No repeated same-direction shift large and persistent enough.,2017: +10 m; 2018: +90 m; 2020: +50 m,2018; 2020,Uncertain,Uncertain
+T715,120.0345173,23.1055222,Erosion candidate,Repeated landward shifts at similar modeled tides.,2017: -90 m; 2018: -30 m; 2020: -60 m; 2024: -80 m,2017; 2020; 2024,Erosion candidate,Erosion candidate
+T725,120.0347189,23.1046204,Uncertain,Comparable observations show large shifts in both directions.,2017: -40 m; 2018: +50 m; 2020: -20 m; 2024: -20 m,2017; 2018,Uncertain,Uncertain
+T735,120.034823,23.1037181,Uncertain,No repeated same-direction shift large and persistent enough.,2017: -10 m; 2018: +10 m; 2020: +0 m; 2024: +10 m,,Uncertain,Uncertain
+T745,120.0346342,23.102814,Uncertain,No repeated same-direction shift large and persistent enough.,2017: -10 m; 2018: +100 m; 2020: +0 m; 2024: +20 m,2018,Uncertain,Uncertain
+T755,120.0344455,23.1019098,Uncertain,No repeated same-direction shift large and persistent enough.,2017: +10 m; 2018: +50 m; 2020: +10 m; 2024: +30 m,2018,Accretion candidate,Uncertain
+T765,120.0352328,23.1010117,Uncertain,No repeated same-direction shift large and persistent enough.,2017: +10 m; 2018: +160 m; 2020: -10 m,2018,Uncertain,Uncertain
+T775,120.034068,23.1001016,Erosion candidate,Repeated landward shifts at similar modeled tides.,2017: -150 m; 2020: -110 m; 2024: -110 m,2017; 2020; 2024,Erosion candidate,Erosion candidate
