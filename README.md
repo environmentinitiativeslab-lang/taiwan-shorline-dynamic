@@ -31,3 +31,7 @@ To regenerate the tide table, install Python 3.11+ dependencies with `pip instal
 
 ## Provisional transect judgement
 Run `python screen_waterline.py` after generating the location histories and tide table. This compares retained SAR offsets at similar modeled tides and flags repeated landward or seaward shifts. The screening is not a tide correction or a claim of confirmed erosion/accretion. See the live [screening rule](https://environmentinitiativeslab-lang.github.io/taiwan-shorline-dynamic/tide_methods.html#screen) and `docs/waterline_screen.csv`.
+
+
+## Public annual view
+The map displays one selected year's observed waterline in gold by default. **Play years** steps through available observations without interpolating missing years. **Compare with 2015** optionally adds a dashed reference line. Point history, tide context and provisional erosion/accretion screening are unchanged.

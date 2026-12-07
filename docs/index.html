@@ -639,7 +639,7 @@
                         }
                     </style>
 
-<link rel="stylesheet" href="transect-history.css?v=4">
+<link rel="stylesheet" href="transect-history.css?v=5">
 </head>
 <body>
 
@@ -658,14 +658,23 @@
       <button type="button" id="cg-show-history" aria-controls="transect-history" aria-pressed="false">Point history</button>
     </nav>
     <section id="cg-panel" aria-label="Annual shoreline controls">
-    <h1>Taiwan Shorline Dynamic</h1><p style="font-weight:600">Cigu, Tainan · Annual observations, 2015–2026</p><p>Sentinel-1A · VV/VH · descending orbit 105</p>
+    <h1>Taiwan Shorline Dynamic</h1>
+    <p class="cg-intro">See where the water met the land each year in Cigu, 2015–2026.</p>
     <label for="cg-year">Selected year <strong id="cg-selected"></strong></label>
     <input id="cg-year" aria-label="Selected year" type="range" min="2014" max="2026" step="1" value="2026">
-    <div style="display:flex;justify-content:space-between"><button class="cg-btn" id="cg-prev" type="button">‹ Previous</button><button class="cg-btn" id="cg-next" type="button">Next ›</button></div>
+    <div class="cg-year-actions">
+      <button class="cg-btn" id="cg-prev" type="button">‹ Previous</button>
+      <button class="cg-btn" id="cg-play" type="button" aria-pressed="false">▶ Play years</button>
+      <button class="cg-btn" id="cg-next" type="button">Next ›</button>
+    </div>
     <article id="cg-status" role="status"></article>
     <div id="cg-waterline-legend" aria-label="Waterline map legend"></div>
-    <label><input id="cg-base" type="checkbox" checked> Show 2015 baseline</label> &nbsp;
-    <label><input id="cg-shift" type="checkbox"> Show shift transects</label><p id="cg-history-hint">Tap near the coastline to see a location history.</p>
+    <p id="cg-history-hint">Tap a coastal point to see its history.</p>
+    <details id="cg-compare"><summary>Compare with 2015</summary>
+      <label><input id="cg-base" type="checkbox"> Show dashed 2015 reference</label>
+      <label><input id="cg-shift" type="checkbox"> Show shifts from 2015 along transects</label>
+      <p id="cg-compare-count"></p>
+    </details>
     <details id="cg-screen-details"><summary>Provisional erosion and accretion</summary>
       <p id="cg-screen-summary"></p>
       <label><input id="cg-screen-colors" type="checkbox"> Color transect points by result</label>
@@ -684,6 +693,7 @@
       <p><small>* Gauge minus EOT20 after aligning their vertical references near Jiangjun. Missing rows were not independently checked. <a href="tide_context.csv">Download CSV</a> · <a href="tide_methods.html">Methods and sources</a></small></p>
     </details>
     <details><summary>Backscatter, polarization and annual summary</summary>
+      <p>Sentinel-1A · VV/VH · descending orbit 105</p>
       <p id="cg-diag"></p><img id="cg-fig" style="width:100%" alt="Selected year VV, VH and VH/VV panels">
       <p><a href="annual_dynamics.png">Apparent shift plot</a> · <a href="annual_scene_inventory.csv">Scene dates and missing years</a></p>
     </details>
@@ -703,33 +713,68 @@
     const ui=document.getElementById('cg-year'), label=document.getElementById('cg-selected'), info=document.getElementById('cg-status'), fig=document.getElementById('cg-fig'), diag=document.getElementById('cg-diag');
     const b=document.getElementById('cg-base'), c=document.getElementById('cg-shift');
     const legend=document.getElementById('cg-waterline-legend');
-    function legendItem(color,text){
+    const count=document.getElementById('cg-compare-count');
+    const prev=document.getElementById('cg-prev'), next=document.getElementById('cg-next'), play=document.getElementById('cg-play');
+    const annualColor='#ffba36', referenceColor='#e6e7ed';
+    const dateFmt=new Intl.DateTimeFormat('en',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+    const observedYears=Object.keys(layers).map(Number).sort((a,b)=>a-b);
+    let timer=null, halo=null;
+    function legendItem(color,text,dashed=false){
       const item=document.createElement('span'), swatch=document.createElement('i');
-      swatch.style.backgroundColor=color;swatch.setAttribute('aria-hidden','true');
+      swatch.className=dashed?'cg-legend-reference':'cg-legend-solid';
+      swatch.style.setProperty('--swatch',color);swatch.setAttribute('aria-hidden','true');
       item.append(swatch,document.createTextNode(text));return item;
     }
     function render(){
       const y=Number(ui.value), row=rows[y];
+      if(halo){map.removeLayer(halo);halo=null}
       for (const v of [...Object.values(layers),...Object.values(shifts)]) if(map.hasLayer(v)) map.removeLayer(v);
-      if (b.checked && layers[baseline] && y!==baseline) layers[baseline].addTo(map);
-      if (layers[y]) layers[y].addTo(map);
-      if (c.checked && shifts[y]) shifts[y].addTo(map);
+      const compare=b.checked && y!==baseline && Boolean(layers[y]);
+      if(compare){
+        layers[baseline].setStyle({color:referenceColor,dashArray:'5 6',weight:2.5,opacity:.9}).addTo(map);
+      }
+      if(c.checked&&shifts[y])shifts[y].addTo(map);
+      if(layers[y]){
+        halo=L.geoJSON(layers[y].toGeoJSON(),{style:{interactive:false,color:'#263336',weight:6,opacity:.88}}).addTo(map);
+        layers[y].setStyle({color:annualColor,dashArray:null,weight:3.3,opacity:1}).addTo(map);
+      }
       legend.replaceChildren();
-      if((b.checked&&y!==baseline)||y===baseline)legend.append(legendItem(rows[baseline].display_color,'2015 reference'));
-      if(y!==baseline&&layers[y])legend.append(legendItem(row.display_color,y+' waterline'));
+      if(layers[y])legend.append(legendItem(annualColor,y+' waterline'));
+      if(compare)legend.append(legendItem(referenceColor,'2015 reference',true));
       if(c.checked&&shifts[y])legend.append(legendItem('#ad4fcb','Shift transects'));
       label.textContent=y;
-      info.textContent=row.status==='observed' ? row.date_utc.slice(0,10)+' UTC • '+(y===baseline?'Baseline':(row.baseline_transects||0)+' paired crossings vs '+baseline+(row.baseline_transects<10?' (low support)':'')) : (row.reason || 'No usable scene');
-      info.style.borderLeft='4px solid '+(row.status==='observed'?row.display_color:'#a6b1b6');
+      ui.setAttribute('aria-valuetext',String(y)+(layers[y]?'':' (no observation)'));
+      info.textContent=row.status==='observed'?'Observed '+dateFmt.format(new Date(row.date_utc))+' (UTC)':'No usable Sentinel-1 observation in '+y+'.';
+      info.style.borderLeft='4px solid '+(layers[y]?annualColor:'#a6b1b6');
+      count.textContent=y===baseline?'2015 is the reference year.':
+        (layers[y]?(row.baseline_transects||0)+' paired crossings vs 2015'+(row.baseline_transects<10?' (low support).':'.'):'No waterline to compare for '+y+'.');
       fig.hidden=row.status!=='observed';diag.textContent=fig.hidden?'No diagnostic image for this year.':'Fixed dB scales across years. VH/VV = VH(dB) − VV(dB).';
       if(!fig.hidden)fig.src='figures/sar_'+y+'.jpg';else fig.removeAttribute('src');
-      document.getElementById('cg-prev').disabled=y===Number(ui.min);
-      document.getElementById('cg-next').disabled=y===Number(ui.max);
+      prev.disabled=y===Number(ui.min);next.disabled=y===Number(ui.max);
       ui.dispatchEvent(new Event('cg-year-change'));
     }
-    for(const el of [ui,b,c])el.addEventListener('input',render);
-    document.getElementById('cg-prev').onclick=()=>{ui.stepDown();render()};
-    document.getElementById('cg-next').onclick=()=>{ui.stepUp();render()};
+    function stop(){
+      if(timer!==null)clearInterval(timer);
+      timer=null;play.textContent='▶ Play years';play.setAttribute('aria-pressed','false');
+    }
+    function step(){
+      const later=observedYears.find(y=>y>Number(ui.value));
+      if(later===undefined){stop();return}
+      ui.value=String(later);render();
+      if(later===observedYears.at(-1))stop();
+    }
+    play.addEventListener('click',()=>{
+      if(timer!==null){stop();return}
+      const year=Number(ui.value);
+      if(!layers[year]||year===observedYears.at(-1)){ui.value=String(observedYears[0]);render()}
+      play.textContent='Ⅱ Pause';play.setAttribute('aria-pressed','true');
+      timer=setInterval(step,1100);
+    });
+    ui.addEventListener('input',()=>{stop();render()});
+    for(const el of [b,c])el.addEventListener('input',render);
+    prev.onclick=()=>{stop();ui.stepDown();render()};
+    next.onclick=()=>{stop();ui.stepUp();render()};
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
     render();
     });
 

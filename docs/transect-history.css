@@ -73,3 +73,11 @@
 #th-screen[hidden]{display:none}
 #th-screen details[open]{flex-basis:100%}
 #th-screen p{margin:4px 0}
+
+.cg-intro{color:#385158}
+.cg-year-actions{display:flex;align-items:stretch;justify-content:space-between;gap:5px}
+.cg-year-actions button{white-space:nowrap}
+#cg-play{background:#055965;color:#fff;font-weight:700;min-width:95px}
+#cg-compare{margin:6px 0}#cg-compare label{display:block;margin:4px 0}
+#cg-waterline-legend i{width:17px;height:0;background:none;border-top:3px solid var(--swatch);border-radius:0}
+#cg-waterline-legend i.cg-legend-reference{border-top:2px dashed #677681}
