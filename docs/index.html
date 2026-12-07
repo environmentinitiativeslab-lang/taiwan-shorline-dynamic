@@ -639,7 +639,7 @@
                         }
                     </style>
 
-<link rel="stylesheet" href="transect-history.css?v=2">
+<link rel="stylesheet" href="transect-history.css?v=3">
 </head>
 <body>
 
@@ -663,13 +663,24 @@
     <input id="cg-year" aria-label="Selected year" type="range" min="2014" max="2026" step="1" value="2026">
     <div style="display:flex;justify-content:space-between"><button class="cg-btn" id="cg-prev" type="button">‹ Previous</button><button class="cg-btn" id="cg-next" type="button">Next ›</button></div>
     <article id="cg-status" role="status"></article>
+    <div id="cg-waterline-legend" aria-label="Waterline map legend"></div>
     <label><input id="cg-base" type="checkbox" checked> Show 2015 baseline</label> &nbsp;
     <label><input id="cg-shift" type="checkbox"> Show shift transects</label><p id="cg-history-hint">Tap near the coastline to see a location history.</p>
+    <details id="cg-tide-details"><summary>Acquisition tide and gauge check</summary>
+      <p id="cg-tide-current" role="status"></p>
+      <p>EOT20 predicts the tide offshore, not the water level at the beach. The plotted waterline shifts are not tide-corrected.</p>
+      <div class="cg-tide-table-wrap" tabindex="0" role="region" aria-label="Tide results by acquisition year">
+        <table id="cg-tide-table"><caption>Estimated offshore tide and Jiangjun gauge checks</caption>
+        <thead><tr><th scope="col">Year</th><th scope="col">Tide (m)</th><th scope="col">vs 2015 (m)</th><th scope="col">Gauge check*</th></tr></thead>
+        <tbody></tbody></table>
+      </div>
+      <p><small>* Gauge minus EOT20 after aligning their vertical references near Jiangjun. Missing rows were not independently checked. <a href="tide_context.csv">Download CSV</a> · <a href="tide_methods.html">Methods and sources</a></small></p>
+    </details>
     <details><summary>Backscatter, polarization and annual summary</summary>
       <p id="cg-diag"></p><img id="cg-fig" style="width:100%" alt="Selected year VV, VH and VH/VV panels">
       <p><a href="annual_dynamics.png">Apparent shift plot</a> · <a href="annual_scene_inventory.csv">Scene dates and missing years</a></p>
     </details>
-    <small>Instantaneous SAR waterline. Tide and positional uncertainty have not been validated. No ICEYE scene in this prototype.</small><p><a href="shorelines.geojson">Waterlines</a> · <a href="transects.csv">Transects</a> · <a href="transect_qc.csv">Screened crossings</a> · <a href="https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc">Data source</a></p>
+    <small>Instantaneous SAR waterline. Tides are modeled separately; positions are not tide-corrected or independently validated. No ICEYE scene in this prototype.</small><p><a href="shorelines.geojson">Waterlines</a> · <a href="transects.csv">Transects</a> · <a href="transect_qc.csv">Screened crossings</a> · <a href="https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc">Data source</a></p>
     </section>
     </div>
 
@@ -684,12 +695,22 @@
     const rows={"2014": {"status": "no_qualifying_scene", "date_utc": null, "reason": "No matching full-footprint Sentinel-1A scene in the queried RTC archive.", "baseline_transects": 0, "display_color": "#4143a7"}, "2015": {"status": "observed", "date_utc": "2015-01-16T21:52:32.685882Z", "baseline_transects": 0, "display_color": "#4773eb"}, "2016": {"status": "observed", "date_utc": "2016-01-11T21:52:33.501015Z", "baseline_transects": 20, "display_color": "#3ba0fd", "shift_layer": "geo_json_483e4b01fc5594b60bc8a2399c52888f"}, "2017": {"status": "observed", "date_utc": "2017-01-05T21:52:42.136399Z", "baseline_transects": 37, "display_color": "#1ecbda", "shift_layer": "geo_json_de1439e05ae5e2b1e1738666626d92aa"}, "2018": {"status": "observed", "date_utc": "2018-01-12T21:52:48.716695Z", "baseline_transects": 41, "display_color": "#1fe9af", "shift_layer": "geo_json_6a0bf51aa3c33ce4494e0b18167a2f0b"}, "2019": {"status": "observed", "date_utc": "2019-01-07T21:52:55.361895Z", "baseline_transects": 41, "display_color": "#55fa76", "shift_layer": "geo_json_787b0631d79e184f5ac814009f68cb9f"}, "2020": {"status": "observed", "date_utc": "2020-01-02T21:53:01.972509Z", "baseline_transects": 47, "display_color": "#99fe42", "shift_layer": "geo_json_d2ec4ac6e09f13d1847c1022031f542a"}, "2021": {"status": "observed", "date_utc": "2021-01-08T21:53:07.783056Z", "baseline_transects": 3, "display_color": "#c6f034", "shift_layer": "geo_json_2edbd92a93dd9628920af288cf8b1dc7"}, "2022": {"status": "observed", "date_utc": "2022-01-03T21:53:13.566939Z", "baseline_transects": 37, "display_color": "#ecd13a", "shift_layer": "geo_json_09d9d3780471785bf5c83ef09c2d16b0"}, "2023": {"status": "observed", "date_utc": "2023-01-10T21:53:08.793960Z", "baseline_transects": 36, "display_color": "#fea933", "shift_layer": "geo_json_a498ae6b1735720e88e3c16fa795a2eb"}, "2024": {"status": "observed", "date_utc": "2024-01-05T21:53:14.305503Z", "baseline_transects": 30, "display_color": "#f9781e", "shift_layer": "geo_json_a416e27e19fc3f47e2cbba65c26b8846"}, "2025": {"status": "observed", "date_utc": "2025-01-11T21:53:08.022984Z", "baseline_transects": 30, "display_color": "#e5470b", "shift_layer": "geo_json_54413b2a0be42871d7bcd5450e7c69e6"}, "2026": {"status": "observed", "date_utc": "2026-01-06T21:52:57.871028Z", "baseline_transects": 14, "display_color": "#c32503", "shift_layer": "geo_json_719bdca589583f17a40dbde0c0a9a973"}}, baseline=2015;
     const ui=document.getElementById('cg-year'), label=document.getElementById('cg-selected'), info=document.getElementById('cg-status'), fig=document.getElementById('cg-fig'), diag=document.getElementById('cg-diag');
     const b=document.getElementById('cg-base'), c=document.getElementById('cg-shift');
+    const legend=document.getElementById('cg-waterline-legend');
+    function legendItem(color,text){
+      const item=document.createElement('span'), swatch=document.createElement('i');
+      swatch.style.backgroundColor=color;swatch.setAttribute('aria-hidden','true');
+      item.append(swatch,document.createTextNode(text));return item;
+    }
     function render(){
       const y=Number(ui.value), row=rows[y];
       for (const v of [...Object.values(layers),...Object.values(shifts)]) if(map.hasLayer(v)) map.removeLayer(v);
       if (b.checked && layers[baseline] && y!==baseline) layers[baseline].addTo(map);
       if (layers[y]) layers[y].addTo(map);
       if (c.checked && shifts[y]) shifts[y].addTo(map);
+      legend.replaceChildren();
+      if((b.checked&&y!==baseline)||y===baseline)legend.append(legendItem(rows[baseline].display_color,'2015 reference'));
+      if(y!==baseline&&layers[y])legend.append(legendItem(row.display_color,y+' waterline'));
+      if(c.checked&&shifts[y])legend.append(legendItem('#ad4fcb','Shift transects'));
       label.textContent=y;
       info.textContent=row.status==='observed' ? row.date_utc.slice(0,10)+' UTC • '+(y===baseline?'Baseline':(row.baseline_transects||0)+' paired crossings vs '+baseline+(row.baseline_transects<10?' (low support)':'')) : (row.reason || 'No usable scene');
       info.style.borderLeft='4px solid '+(row.status==='observed'?row.display_color:'#a6b1b6');
@@ -697,6 +718,7 @@
       if(!fig.hidden)fig.src='figures/sar_'+y+'.jpg';else fig.removeAttribute('src');
       document.getElementById('cg-prev').disabled=y===Number(ui.min);
       document.getElementById('cg-next').disabled=y===Number(ui.max);
+      ui.dispatchEvent(new Event('cg-year-change'));
     }
     for(const el of [ui,b,c])el.addEventListener('input',render);
     document.getElementById('cg-prev').onclick=()=>{ui.stepDown();render()};
@@ -2429,6 +2451,8 @@
     cgMobileLayers.addTo(map_1caa7166a828810cae0aea72a54b4aa1);
 
 </script>
+<script src="tide-context-data.js?v=1"></script>
+<script src="tide-context.js?v=1"></script>
 <script src="transect-history-data.js"></script>
-<script src="transect-history.js?v=2" data-map="map_1caa7166a828810cae0aea72a54b4aa1"></script>
+<script src="transect-history.js?v=3" data-map="map_1caa7166a828810cae0aea72a54b4aa1"></script>
 </html>

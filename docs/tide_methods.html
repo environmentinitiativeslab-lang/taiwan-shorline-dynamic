@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cigu acquisition tides | Taiwan Shorline Dynamic</title>
+<style>
+body{max-width:45rem;margin:2rem auto;padding:0 1.2rem;background:#fcfefe;color:#112c33;font:1rem/1.62 system-ui,sans-serif}
+h1,h2{color:#054e5a;line-height:1.2}a{color:#075a70}li{margin:.4rem 0}
+</style></head>
+<body>
+<nav><a href="./">Back to the interactive map</a> · <a href="tide_context.csv">Download the results CSV</a></nav>
+<h1>Tides at the Sentinel-1 overpasses</h1>
+<p>EOT20 gives a modeled tide at all 12 acquisition times (2015–2026). Heights range from −0.964 to +0.316 m relative to the model’s reference, a span of 1.280 m. The January 2026 estimate was 0.743 m lower than at the January 2015 reference. A lower tide can move a visible waterline seaward without sediment gain; a higher tide can move it landward without sediment loss.</p>
+<h2>Global tide model</h2>
+<p>Predictions use the exact UTC timestamps in the Sentinel-1 RTC inventory and the EOT20 ocean-tide model at 120.000° E, 23.138° N, just offshore of the Cigu study area. The two surrounding wet latitude nodes are linearly interpolated at that longitude. The grid spacing is 0.125°. We use 15 supplied harmonic constituents with pyTMD’s FES astronomical/nodal convention, omitting Sa and Ssa (which can include seasonal non-tidal signals) and not inferring additional constituents. “vs 2015” subtracts the January 2015 modeled tide at the same point. It is a vertical difference, not shoreline displacement.</p>
+<h2>Independent Jiangjun gauge check</h2>
+<p>We queried the CWA Jiangjun radar gauge (IOC code <em>tjia</em>, 120.08302° E, 23.21163° N) at each overpass. The public feed returned records near three acquisition times (2024, 2025 and 2026); no records were returned near the older overpasses. For the three available years, hourly observations within ±3 days were compared with EOT20 at a wet, offshore proxy on the same latitude (120.000° E). For each window, a constant median difference aligns the station’s vertical reference to the model, excluding the ±2 hours around the acquisition from that alignment. The gauge estimate at the overpass is linearly interpolated between hourly readings at most one hour apart. This is a check of tidal variability after alignment, not of the absolute vertical datum, and the proxy is not inside the harbor.</p>
+<ul>
+<li>2024: 144 hourly observations, window RMSE 0.109 m, gauge minus model at overpass +0.019 m.</li>
+<li>2025: 138 hourly observations, window RMSE 0.084 m, gauge minus model at overpass +0.034 m.</li>
+<li>2026: 142 hourly observations, window RMSE 0.093 m, gauge minus model at overpass −0.179 m.</li>
+</ul>
+<p>The IOC data are provided as received. No raw gauge time series is redistributed here. These three windows do not establish model accuracy for the other nine years or for the beach.</p>
+<h2>What is not corrected</h2>
+<p>The map and location charts preserve the observed SAR waterlines and existing quality screening. EOT20 does not measure surge, wave runup or water levels inside the lagoon. A horizontal shoreline correction would also need reliable local beach slopes and a check against independent shoreline measurements. The map does not classify erosion or accretion from these observations alone.</p>
+<h2>Sources and reproduction</h2>
+<ul>
+<li><a href="https://doi.org/10.17882/79489">Hart-Davis et al. (2021), EOT20 data</a>; <a href="https://doi.org/10.5194/essd-13-3869-2021">model paper</a>; <a href="https://github.com/chadagreene/Tide-Model-Driver/blob/main/doc/tide_model_data.md">TMD3 NetCDF conversion</a>.</li>
+<li><a href="https://www.ioc-sealevelmonitoring.org/station.php?code=tjia">Jiangjun, CWA/IOC Sea Level Station Monitoring Facility</a>, accessed 7 December 2026, <a href="https://doi.org/10.14284/482">DOI 10.14284/482</a>; <a href="https://www.ioc-sealevelmonitoring.org/disclaimer.php">data policy and caveats</a>.</li>
+<li><a href="annual_scene_inventory.csv">Sentinel-1 RTC acquisition inventory</a> · <a href="https://github.com/environmentinitiativeslab-lang/taiwan-shorline-dynamic/blob/main/tide_context.py">Python reproduction script</a>.</li>
+</ul>
+</body>
+</html>

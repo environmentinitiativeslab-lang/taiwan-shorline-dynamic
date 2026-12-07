@@ -11,7 +11,7 @@
   let active=null, selection, el;
   const root=document.createElement('section');
   root.setAttribute('id','transect-history');
-  root.innerHTML='<header><div><span class="th-kicker">CIGU · POINT HISTORY</span><h2 id="th-title">Shoreline change by location</h2></div><button id="th-close" type="button" aria-label="Collapse location history">−</button></header><div class="th-content" id="th-content"><label for="th-select">Transect</label><select id="th-select"><option value="">Click a coastal point or choose a transect</option></select><p id="th-meta">Select a point near the coastline.</p><p id="th-pick-status" role="status" hidden></p><div id="th-chart"></div><div class="th-foot"><span>+ seaward · − landward</span><span>Relative to the 2015 waterline</span></div><details id="th-table"><summary>View values and missing years</summary><div id="th-rows"></div></details><p class="th-note">Instantaneous SAR waterline. Changes are provisional; tides and positional accuracy have not been validated.</p></div>';
+  root.innerHTML='<header><div><span class="th-kicker">CIGU · POINT HISTORY</span><h2 id="th-title">Shoreline change by location</h2></div><button id="th-close" type="button" aria-label="Collapse location history">−</button></header><div class="th-content" id="th-content"><label for="th-select">Transect</label><select id="th-select"><option value="">Click a coastal point or choose a transect</option></select><p id="th-meta">Select a point near the coastline.</p><p id="th-pick-status" role="status" hidden></p><div id="th-chart"></div><div class="th-foot"><span>+ seaward · − landward</span><span>Relative to the 2015 waterline</span></div><details id="th-table"><summary>View values and missing years</summary><div id="th-rows"></div></details><p class="th-note">Instantaneous SAR waterline. Offsets are not tide-corrected. See the Timeline for acquisition tide estimates.</p></div>';
   const dock=document.querySelector('.cg-dock');
   (dock || document.body).append(root);
   const compact=matchMedia('(max-width:700px), (max-width:950px) and (max-height:530px)');
@@ -134,6 +134,5 @@
   el.close.setAttribute('aria-controls','th-content');
   el.close.setAttribute('aria-expanded',String(!el.content.hidden));
   el.close.addEventListener('click',()=>{el.content.hidden=!el.content.hidden;el.close.textContent=el.content.hidden?'+':'−';el.close.setAttribute('aria-expanded',String(!el.content.hidden))});
-  document.getElementById('cg-year')?.addEventListener('input',()=>{if(active)makeChart(D.transects[active])});
-  for(const id of ['cg-prev','cg-next'])document.getElementById(id)?.addEventListener('click',()=>{if(active)makeChart(D.transects[active])});
+  document.getElementById('cg-year')?.addEventListener('cg-year-change',()=>{if(active)makeChart(D.transects[active])});
 })();

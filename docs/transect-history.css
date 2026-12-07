@@ -48,3 +48,16 @@
   #th-close{display:none}
   #th-chart svg{max-height:195px}
 }
+
+#cg-waterline-legend{display:flex;flex-wrap:wrap;gap:4px 11px;margin:0 0 7px;color:#21434a;font-size:.88em}
+#cg-waterline-legend:empty{display:none}
+#cg-waterline-legend span{display:inline-flex;align-items:center;gap:4px}
+#cg-waterline-legend i{width:14px;height:3px;border-radius:2px}
+#cg-tide-details{padding:5px 0 6px;border-block:1px solid #e2eceb;margin:6px 0}
+#cg-tide-details summary{font-weight:700;color:#054e5a}
+#cg-tide-current{font-weight:600}
+.cg-tide-table-wrap{overflow:auto;max-height:205px}
+#cg-tide-table{border-collapse:collapse;width:100%;font-size:.93em}
+#cg-tide-table caption{padding:.15em 0;color:#385158;caption-side:top}
+#cg-tide-table th,#cg-tide-table td{padding:4px 5px;text-align:left;border-bottom:1px solid #e2eceb}
+#cg-tide-table tr[aria-current="true"]{background:#eaf6f5;font-weight:700}
