@@ -8,7 +8,9 @@
   const years=D.years;
   const entries=Object.entries(D.transects);
   const pins=L.layerGroup().addTo(map);
-  const options={radius:3,weight:1.2,color:'#073d45',fillColor:'#f3fffb',fillOpacity:.85,bubblingMouseEvents:false};
+  const pointPane=map.createPane('ciguTransects');
+  pointPane.style.zIndex='430';
+  const options={pane:'ciguTransects',radius:3,weight:1.2,color:'#073d45',fillColor:'#f3fffb',fillOpacity:.85,bubblingMouseEvents:false};
   let active=null, selection, el;
   const root=document.createElement('section');
   root.setAttribute('id','transect-history');
@@ -42,7 +44,7 @@
   }
   el=Object.fromEntries(['title','close','content','meta','pick-status','chart','table','rows','select'].map(k=>[k,root.querySelector('#th-'+k)]));
   const label=(x)=>'T'+String(x).padStart(3,'0');
-  const screenColors={erosion:'#9c3828',accretion:'#087259',uncertain:'#4f6674'};
+  const screenColors={erosion:'#dc4439',accretion:'#2c69dc',uncertain:'#ffe044'};
   const screenToggle=document.getElementById('cg-screen-colors');
   const screenLegend=document.getElementById('cg-screen-summary');
   if(screen&&screenLegend){
@@ -60,14 +62,25 @@
       .on('click',e=>{if(e.originalEvent)L.DomEvent.stopPropagation(e.originalEvent);selectPoint(id);});
     markers.set(id,marker);
   }
-  screenToggle?.addEventListener('input',()=>{
-    for(const [id,marker] of markers){
-      const fill=screenColors[screen?.transects[id]?.key]||options.fillColor;
-      marker.setStyle({fillColor:screenToggle.checked?fill:options.fillColor,
-        color:screenToggle.checked?'#fff':options.color, fillOpacity:screenToggle.checked?1:options.fillOpacity});
-      marker.setRadius(screenToggle.checked?5:options.radius);
-    }
-  });
+  const dotKey=document.getElementById('cg-screen-key');
+  for(const [key,color] of Object.entries(screenColors)){
+    dotKey?.querySelector('.cg-'+key)?.style.setProperty('--dot-color',color);
+  }
+  function updateDot(marker,id,selected=false){
+    const key=screen?.transects[id]?.key;
+    const colored=Boolean(screenToggle?.checked && screenColors[key]);
+    marker.setStyle({fillColor:colored?screenColors[key]:options.fillColor,
+      color:colored?'#203238':options.color,
+      weight:selected?2.8:1.25, fillOpacity:colored||selected?1:options.fillOpacity});
+    marker.setRadius(selected?8.5:(colored?(key==='uncertain'?4:5):options.radius));
+  }
+  function updateDots(){
+    if(dotKey)dotKey.hidden=!(screenToggle?.checked && screen);
+    for(const [id,marker] of markers)updateDot(marker,id);
+    if(selection)updateDot(selection,active,true);
+  }
+  screenToggle?.addEventListener('input',updateDots);
+  updateDots();
   const svgns='http://www.w3.org/2000/svg';
   function svg(tag,attrs,parent,content){
     const n=document.createElementNS(svgns,tag);
@@ -144,7 +157,8 @@
     const n=years.filter(y=>p.years[y].value!==null).length;
     el.meta.textContent=p.lat.toFixed(5)+'° N, '+p.lon.toFixed(5)+'° E · '+n+' / '+years.filter(y=>D.dates[y]).length+' dates including baseline'+(Number.isFinite(distance)&&distance>20?' · '+Math.round(distance)+' m from click':'');
     if(selection)map.removeLayer(selection);
-    selection=L.circleMarker([p.lat,p.lon],{radius:8,weight:2.5,color:'#ffffff',fillColor:'#b34625',fillOpacity:1,bubblingMouseEvents:false}).addTo(map);
+    selection=L.circleMarker([p.lat,p.lon],options).addTo(map);
+    updateDot(selection,id,true);
     selection.on('click',e=>{if(e.originalEvent)L.DomEvent.stopPropagation(e.originalEvent);selectPoint(id);});
     if(fromDropdown)map.panTo([p.lat,p.lon],{animate:false});
     openHistory();

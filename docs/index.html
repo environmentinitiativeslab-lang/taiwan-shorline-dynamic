@@ -639,7 +639,7 @@
                         }
                     </style>
 
-<link rel="stylesheet" href="transect-history.css?v=5">
+<link rel="stylesheet" href="transect-history.css?v=6">
 </head>
 <body>
 
@@ -669,6 +669,12 @@
     </div>
     <article id="cg-status" role="status"></article>
     <div id="cg-waterline-legend" aria-label="Waterline map legend"></div>
+    <div id="cg-screen-key" aria-label="Transect dot colors" hidden>
+      <span class="cg-dot-key-title">Dots:</span>
+      <span class="cg-erosion">Erosion candidate</span>
+      <span class="cg-accretion">Accretion candidate</span>
+      <span class="cg-uncertain">Uncertain</span>
+    </div>
     <p id="cg-history-hint">Tap a coastal point to see its history.</p>
     <details id="cg-compare"><summary>Compare with 2015</summary>
       <label><input id="cg-base" type="checkbox"> Show dashed 2015 reference</label>
@@ -677,8 +683,7 @@
     </details>
     <details id="cg-screen-details"><summary>Provisional erosion and accretion</summary>
       <p id="cg-screen-summary"></p>
-      <label><input id="cg-screen-colors" type="checkbox"> Color transect points by result</label>
-      <div id="cg-screen-key" aria-label="Screening legend"><span class="cg-erosion">Erosion candidate</span><span class="cg-accretion">Accretion candidate</span><span class="cg-uncertain">Uncertain</span></div>
+      <label><input id="cg-screen-colors" type="checkbox" checked> Color transect dots by result</label>
       <p>Similar modeled tide levels were compared with 2015. A candidate is not confirmed erosion or accretion.</p>
       <p><a href="waterline_screen.csv">Download transect judgements</a> · <a href="tide_methods.html#screen">Screening rule</a></p>
     </details>
@@ -2507,5 +2512,5 @@
 <script src="tide-context.js?v=1"></script>
 <script src="waterline-screen-data.js?v=1"></script>
 <script src="transect-history-data.js"></script>
-<script src="transect-history.js?v=4" data-map="map_1caa7166a828810cae0aea72a54b4aa1"></script>
+<script src="transect-history.js?v=5" data-map="map_1caa7166a828810cae0aea72a54b4aa1"></script>
 </html>

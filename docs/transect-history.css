@@ -81,3 +81,12 @@
 #cg-compare{margin:6px 0}#cg-compare label{display:block;margin:4px 0}
 #cg-waterline-legend i{width:17px;height:0;background:none;border-top:3px solid var(--swatch);border-radius:0}
 #cg-waterline-legend i.cg-legend-reference{border-top:2px dashed #677681}
+
+#cg-screen-key{align-items:center;margin:0 0 7px;font-size:.83em}
+#cg-screen-key[hidden]{display:none}
+.cg-dot-key-title{font-weight:700;margin-right:2px}
+#cg-screen-key span:not(.cg-dot-key-title)::before{content:"";display:inline-block;width:.7em;height:.7em;
+  margin-right:4px;border-radius:50%;background:var(--dot-color);border:1px solid #203238;vertical-align:baseline}
+.cg-erosion{color:#8d281f;background:#fbece7}
+.cg-accretion{color:#19488d;background:#eaf1fd}
+.cg-uncertain{color:#594a12;background:#fff5cb}
