@@ -640,6 +640,7 @@
                     </style>
 
 <link rel="stylesheet" href="transect-history.css?v=6">
+<link rel="stylesheet" href="map-export.css?v=1">
 </head>
 <body>
 
@@ -660,6 +661,7 @@
     <section id="cg-panel" aria-label="Annual shoreline controls">
     <h1>Taiwan Shorline Dynamic</h1>
     <p class="cg-intro">See where the water met the land each year in Cigu, 2015–2026.</p>
+    <button class="cg-btn" id="cg-export-open" type="button">↓ Export map</button>
     <label for="cg-year">Selected year <strong id="cg-selected"></strong></label>
     <input id="cg-year" aria-label="Selected year" type="range" min="2014" max="2026" step="1" value="2026">
     <div class="cg-year-actions">
@@ -707,6 +709,19 @@
     </div>
 
             <div class="folium-map" id="map_1caa7166a828810cae0aea72a54b4aa1" ></div>
+
+<dialog id="cg-export-modal" aria-labelledby="cg-export-title">
+  <form method="dialog" class="cg-export-head">
+    <h2 id="cg-export-title">Export current map</h2>
+    <button class="cg-btn" aria-label="Close export" type="submit">Close</button>
+  </form>
+  <p id="cg-export-status" role="status">Preparing the map…</p>
+  <img id="cg-export-preview" alt="Map layout preview" hidden>
+  <div class="cg-export-actions">
+    <a class="cg-btn" id="cg-export-png" hidden>Download PNG</a>
+    <a class="cg-btn" id="cg-export-svg" hidden>Download SVG</a>
+  </div>
+</dialog>
 
 </body>
 <script>
@@ -809,6 +824,7 @@
   "maxZoom": 19,
   "maxNativeZoom": 19,
   "noWrap": false,
+  "crossOrigin": "anonymous",
   "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
   "subdomains": "abc",
   "detectRetina": false,
@@ -835,7 +851,7 @@
 
             map_1caa7166a828810cae0aea72a54b4aa1.fitBounds(
                 [[23.1, 120.028], [23.17, 120.1]],
-                {"padding": [25, 25]}
+                {"padding": [25, 25], "animate": false}
             );
 
 
@@ -2513,4 +2529,6 @@
 <script src="waterline-screen-data.js?v=1"></script>
 <script src="transect-history-data.js"></script>
 <script src="transect-history.js?v=5" data-map="map_1caa7166a828810cae0aea72a54b4aa1"></script>
+<script src="taiwan-locator.js?v=1"></script>
+<script src="map-export.js?v=1" data-map="map_1caa7166a828810cae0aea72a54b4aa1"></script>
 </html>
